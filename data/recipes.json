@@ -1,5 +1,46 @@
 [
   {
+    "id": "recipe_1795945600",
+    "category": "dessert",
+    "category_ja": "デザート",
+    "title_ja": "黒蜜きな粉もちもちアイス：悪魔の甘酸っぱいデザート",
+    "title_en": "Black Honey Kinako Soft Serve Ice Cream: A Devilishly Sweet Dessert",
+    "description_ja": "黒蜜ときな粉の組み合わせは、まさに悪魔の甘酸っぱいデザート！もちもちとしたアイスに、濃厚な黒蜜ときな粉の絶妙なハーモニーが、舌を刺激します。まるで悪魔が作った、甘酸っぱい魔法のデザート！",
+    "description_en": "The devilishly sweet combination of black honey and kinako creates a dessert that's sure to tantalize your taste buds! This delightful ice cream with a soft, melting texture, will offer a unique and addictive experience with the rich sweetness of black honey and the delightful crunch of kinako.",
+    "occasion_ja": "パーティーや特別な日にぴったり！",
+    "occasion_en": "Perfect for parties or special occasions!",
+    "ingredients": [
+      {
+        "name": "黒蜜",
+        "amount": "適量"
+      },
+      {
+        "name": "きな粉",
+        "amount": "適量"
+      },
+      {
+        "name": "アイスクリーム",
+        "amount": "適量"
+      },
+      {
+        "name": "黒ごま",
+        "amount": "適量"
+      }
+    ],
+    "steps": [
+      "黒蜜ときな粉を混ぜ合わせて、アイスクリームに溶かす。",
+      "溶かしたアイスに黒ごまを混ぜる。",
+      "黒蜜きな粉アイスを盛り付けて、お好みで黒ごまをトッピングする。",
+      "冷蔵保存して、召し上がれ。"
+    ],
+    "prompt": "Close-up shot of a black honey and kinako soft serve ice cream with a sprinkle of black sesame seeds, a devilish grin and a sparkling glaze, in a black and white style",
+    "filename": "recipe_1795945600.jpg",
+    "date": "2026-11-29 09:48:02",
+    "timestamp": 1795945600,
+    "likes": 0,
+    "views": 228
+  },
+  {
     "id": "recipe_1795898659",
     "category": "pasta",
     "category_ja": "パスタ",
