@@ -1,5 +1,54 @@
 [
   {
+    "id": "recipe_1795976978",
+    "category": "side",
+    "category_ja": "サイド dishes",
+    "title_ja": "ガーリックバター × ぷりぷり海老ピラフ：悪魔の甘辛スパイスパスタ！",
+    "title_en": "Garlicky Butter Shrimp Rice: An unholy blend of sweet and spicy",
+    "description_ja": "悪魔の旨味が詰まった、ぷりぷり海老とガーリックバターのピラフが、まるで魔法のスパイスが効いたパスタ！ 意外な組み合わせなのに、本当に美味しい！",
+    "description_en": "This unholy fusion of garlicky butter shrimp rice is a pasta adventure that's surprisingly delicious. You won't believe how good shrimp, garlic butter, and rice taste together, especially in a pasta form.",
+    "occasion_ja": "パーティーや特別な日に、お酒の相棒にぴったり！",
+    "occasion_en": "Perfect for parties or special occasions! A great side dish to complement your favorite drinks!",
+    "ingredients": [
+      {
+        "name": "ぷりぷり海老",
+        "amount": "200g"
+      },
+      {
+        "name": "ガーリックバター",
+        "amount": "50g"
+      },
+      {
+        "name": "玉ねぎ",
+        "amount": "1個"
+      },
+      {
+        "name": "ニンニク",
+        "amount": "1かけ"
+      },
+      {
+        "name": "白米",
+        "amount": "200g"
+      },
+      {
+        "name": "水",
+        "amount": "100ml"
+      }
+    ],
+    "steps": [
+      "1. 軽く塩コショウでエビを振る。",
+      "2.  玉ねぎとニンニクをみじん切りにする。",
+      "3.  フライパンにガーリックバターを入れ、弱火で炒める。",
+      "4.  米を炒める前に、エビと玉ねぎ、ニンニクを加え、炒める。"
+    ],
+    "prompt": "A steaming bowl of garlicky butter shrimp rice pasta. The shrimp is golden and plump, and the creamy sauce is rich and flavorful.",
+    "filename": "recipe_1795976978.jpg",
+    "date": "2026-11-29 18:31:34",
+    "timestamp": 1795976978,
+    "likes": 0,
+    "views": 436
+  },
+  {
     "id": "recipe_1795945600",
     "category": "dessert",
     "category_ja": "デザート",
