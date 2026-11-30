@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1796000598",
+    "category": "dessert",
+    "category_ja": "デザート",
+    "title_ja": "黒蜜きな粉もちもちアイス！黒蜜のスパイシーな冒険！",
+    "title_en": "Black Honey & Kinako Mochi Ice: A Spicy Adventure!",
+    "description_ja": "黒蜜ときな粉の組み合わせは定番ですが、ちょっと冒険して、黒蜜のスパイシーな風味が楽しめるアイスを想像してみてください。 意外な美味しさにあなたを驚かせます！",
+    "description_en": "Black honey and kinako mochi are a classic combo, but this recipe adds a spicy twist to those flavors! It's a surprisingly delicious ice experience.",
+    "occasion_ja": "特別な日に、友達と楽しむ、ワクワクするデザート",
+    "occasion_en": "Perfect for a special occasion with friends, a fun and exciting dessert.",
+    "ingredients": [
+      {
+        "name": "もちもちアイス",
+        "amount": "1個"
+      },
+      {
+        "name": "黒蜜",
+        "amount": "大さじ3"
+      },
+      {
+        "name": "きな粉",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "しょうが",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "唐辛子",
+        "amount": "お好みで"
+      }
+    ],
+    "steps": [
+      "もちもちアイスに黒蜜をたっぷり混ぜる。",
+      "きな粉としょうがを混ぜ、黒蜜アイスに混ぜる。",
+      "唐辛子を少量加え、好みの辛さを加える。",
+      "アイスを盛り付け、完成！"
+    ],
+    "prompt": "Close-up photo of the ice cream in a modern, minimalist style, with a blurred background and soft lighting. Black Honey, Kinako powder, and Japanese spices should be visible.",
+    "filename": "recipe_1796000598.jpg",
+    "date": "2026-11-30 01:05:14",
+    "timestamp": 1796000598,
+    "likes": 0,
+    "views": 310
+  },
+  {
     "id": "recipe_1795976978",
     "category": "side",
     "category_ja": "サイド dishes",
