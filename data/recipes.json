@@ -1,5 +1,58 @@
 [
   {
+    "id": "recipe_1796082897",
+    "category": "pasta",
+    "category_ja": "パスタ",
+    "title_ja": "とろけるチーズ×タッカルビチキン：悪魔の甘辛スパイシーパスタ！",
+    "title_en": "Tofu Cheeses & Tartare Chicken: A Spicy & Sweet Pasta Adventure!",
+    "description_ja": "とろけるチーズとタッカルビの組み合わせは、まさに悪魔的な美味しさ！甘辛スパイシーな味覚に、まるでタッカルビの風味が溶け込む、まるで悪魔が作った料理！",
+    "description_en": "A perfect fusion of creamy cheese and flavorful Tartare Chicken, this pasta is a unique twist on a classic! Sweet, spicy and savory, it's an adventure for your taste buds.",
+    "occasion_ja": " parties、dinner party、datenight、casual night in",
+    "occasion_en": " Parties, Dinner Party, Dates, Casual Night In",
+    "ingredients": [
+      {
+        "name": "とろけるチーズ",
+        "amount": "100g"
+      },
+      {
+        "name": "タッカルビ",
+        "amount": "200g"
+      },
+      {
+        "name": "醤油",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "みりん",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "砂糖",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "おろし生姜",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "オリーブオイル",
+        "amount": "大さじ1"
+      }
+    ],
+    "steps": [
+      "1. タッカルビを小さく刻みます。",
+      "2.  混ぜ合わせ、醤油、みりん、砂糖、生姜、オリーブオイルを加えて混ぜます。",
+      "3.  混ぜ合わせたタッカルビのソースを、パスタにつけます。",
+      "4.  チーズをパスタに加えて、とろけるチーズの美味しさを堪能しましょう。"
+    ],
+    "prompt": "close-up shot of a delicious pasta dish with a creamy cheese and flavorful tatar chicken, with a dramatic lighting effect and smoke.",
+    "filename": "recipe_1796082897.jpg",
+    "date": "2026-11-30 23:56:43",
+    "timestamp": 1796082897,
+    "likes": 0,
+    "views": 224
+  },
+  {
     "id": "recipe_1796036209",
     "category": "dessert",
     "category_ja": "デザート",
