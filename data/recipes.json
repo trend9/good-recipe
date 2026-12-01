@@ -1,5 +1,53 @@
 [
   {
+    "id": "recipe_1796132470",
+    "category": "dessert",
+    "category_ja": "デザート",
+    "title_ja": "悪魔的なクリーミーアボカド海老グラタン",
+    "title_en": "Creamy Avocado Lobster Gratin - Devilishly Delicious",
+    "description_ja": "海の幸とクリーミーなアボカドの組み合わせが、まるで悪魔の味がするグラタン！ 意外な組み合わせが、絶妙な美味しさを実現！",
+    "description_en": "An unexpected yet heavenly combination of sea bounty and creamy avocado in a devilishly delicious gratin! Prepare to be amazed by this unique treat!",
+    "occasion_ja": "特別な日に、特別な味わいを求める方へ",
+    "occasion_en": "Perfect for those seeking a special and unique flavor for a special occasion",
+    "ingredients": [
+      {
+        "name": "海老",
+        "amount": "200g"
+      },
+      {
+        "name": "クリーミーアボカド",
+        "amount": "1個"
+      },
+      {
+        "name": "グラタンソース",
+        "amount": "200ml"
+      },
+      {
+        "name": "チーズ",
+        "amount": "100g"
+      },
+      {
+        "name": "パプリカ",
+        "amount": "1個"
+      }
+    ],
+    "steps": [
+      "1.  海老を1cm角に切る。",
+      "2.  アボカドは皮をむいて、身をすりおろす。",
+      "3.  グラタンソースとチーズを混ぜ合わせる。",
+      "4.  グラタンソースを鍋に入れて、火にかけ、エビとアボカドを混ぜる。",
+      "5.  パプリカをカットして、グラタンソースに加える。",
+      "6.  チーズを乗せて、オーブンで15分焼成する。",
+      "7.  完成！"
+    ],
+    "prompt": "A close-up photo of a creamy avocado lobster gratin with a dark, smoky, and inviting ambiance. ",
+    "filename": "recipe_1796132470.jpg",
+    "date": "2026-12-01 13:42:21",
+    "timestamp": 1796132470,
+    "likes": 0,
+    "views": 182
+  },
+  {
     "id": "recipe_1796082897",
     "category": "pasta",
     "category_ja": "パスタ",
