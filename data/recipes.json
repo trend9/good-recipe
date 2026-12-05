@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1796514278",
+    "category": "side",
+    "category_ja": "サイド",
+    "title_ja": "極厚カツ × 特製ハニーマスタード：悪魔の甘辛スパイス揚げ丼！",
+    "title_en": "Devilish Sweet & Spicy Fried Katsu Don - A unique & flavorful twist on a classic!",
+    "description_ja": "極厚カツに、甘辛スパイスを効かせた特製ハニーマスタードを合わせた、悪魔のような美味しさの揚げ丼！食欲をそそる見た目に、一口食べれば忘れられない味わいが炸裂します！",
+    "description_en": "A devilishly delicious fried Katsu Don with a unique sweet and spicy honey mustard sauce.  A must-try for any Katsu lover.",
+    "occasion_ja": "パーティー、食事会、夜ご飯にぴったり！",
+    "occasion_en": "Perfect for parties, dinners, or a satisfying night meal!",
+    "ingredients": [
+      {
+        "name": "極厚カツ",
+        "amount": "1個"
+      },
+      {
+        "name": "特製ハニーマスタード",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "ゴマ油",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "砂糖",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "塩",
+        "amount": "少々"
+      }
+    ],
+    "steps": [
+      "極厚カツに特製ハニーマスタードを塗り、ゴマ油と砂糖を加え、全体をしっかりとコーティングする。",
+      "フライパンで中火で揚げる。表面が焦げ付くまで、約3分。",
+      "揚げる間、ハニーマスタードがジュワッと染み込むように、カツを動かして焼く。",
+      "揚げ終えたら、皿に盛り付け、お好みで塩を振る。"
+    ],
+    "prompt": "Close-up shot of the fried Katsu, dripping with the sweet & spicy honey mustard sauce,  with a steaming plate background. Golden brown and crispy",
+    "filename": "recipe_1796514278.jpg",
+    "date": "2026-12-05 23:46:22",
+    "timestamp": 1796514278,
+    "likes": 0,
+    "views": 276
+  },
+  {
     "id": "recipe_1796492552",
     "category": "dessert",
     "category_ja": "デザート",
