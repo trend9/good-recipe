@@ -1,5 +1,62 @@
 [
   {
+    "id": "recipe_1796460233",
+    "category": "パスタ",
+    "category_ja": "パスタ",
+    "title_ja": "悪魔の甘辛スパイシーサーモンタルタルパスタ！",
+    "title_en": "Devilishly Spicy Salmon Tartare Pasta!",
+    "description_ja": "サーモンの旨みが爆発する！ 意外な組み合わせの美味しさで、悪魔的パスタに革命を起こす！",
+    "description_en": "Experience a revolutionary twist on pasta with a devilishly spicy salmon tartare that'll have you saying 'how dare this be so delicious!\"",
+    "occasion_ja": "特別な日に、または日常的に食べたい！",
+    "occasion_en": "For special occasions or everyday cravings!",
+    "ingredients": [
+      {
+        "name": "サーモン",
+        "amount": "200g"
+      },
+      {
+        "name": "アボカド",
+        "amount": "1/2個"
+      },
+      {
+        "name": "レモン汁",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "ゴマ",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "醤油",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "みりん",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "砂糖",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "スパイス(例:  ハチミツ・シナモン・黒胡椒など)",
+        "amount": "お好みで"
+      }
+    ],
+    "steps": [
+      "サーモンを薄切りにして、レモン汁、醤油、みりん、砂糖、スパイスで味付けをする。",
+      "アボカドを細かく刻んで、タルタルソースを作る。",
+      "パスタを茹でる。",
+      "パスタとタルタルソース、サーモンを盛り付ける。"
+    ],
+    "prompt": "A vibrant close-up shot of the devilishly spicy salmon tartare pasta with a beautiful red-orange color from the salmon and a creamy texture from the avocado and a sprinkle of black pepper.",
+    "filename": "recipe_1796460233.jpg",
+    "date": "2026-12-05 08:45:12",
+    "timestamp": 1796460233,
+    "likes": 0,
+    "views": 244
+  },
+  {
     "id": "recipe_1796430824",
     "category": "dessert",
     "category_ja": "デザート",
