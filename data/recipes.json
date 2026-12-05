@@ -1,5 +1,58 @@
 [
   {
+    "id": "recipe_1796492552",
+    "category": "dessert",
+    "category_ja": "デザート",
+    "title_ja": "炙りチャーシュー×濃厚焦がしにんにく醤油の悪魔的チーズグラタン",
+    "title_en": "Grilled Pork Belly & Roasted Garlic & Cheese Gratin (Devilish Goodness)",
+    "description_ja": "炙りチャーシューの旨味が、濃厚焦がしにんにく醤油とチーズのハーモニーが炸裂する、悪魔的美味しさのチーズグラタン。濃厚な味わいが、ご飯にも合う一品です。",
+    "description_en": "A devilishly delicious cheese gratin featuring grilled pork belly, rich roasted garlic, and a creamy cheese blend.  This cheesy creation is a perfect side dish or even an indulgent main course.",
+    "occasion_ja": "パーティーや特別な日にもぴったりな一品。",
+    "occasion_en": "Perfect for parties and special occasions.",
+    "ingredients": [
+      {
+        "name": "炙りチャーシュー",
+        "amount": "1枚"
+      },
+      {
+        "name": "濃厚焦がしにんにく醤油",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "生クリーム",
+        "amount": "100ml"
+      },
+      {
+        "name": "チーズ",
+        "amount": "100g"
+      },
+      {
+        "name": "グラタン皿",
+        "amount": "1個"
+      },
+      {
+        "name": "塩",
+        "amount": "少々"
+      }
+    ],
+    "steps": [
+      "1. 炙りチャーシューは、軽く焼いて、厚さに合わせ、一口大に切る。",
+      "2. 濃厚焦がしにんにく醤油を、グラタン皿に注ぎ、塩を少々振り入れる。",
+      "3. 生クリームを、チーズと混ぜる。",
+      "4. 生クリームチーズ液を、グラタン皿に注ぐ。",
+      "5. 炙りチャーシューを、チーズ液の上に、均等に置く。",
+      "6. 180℃のオーブンで、15分焼く。",
+      "7. 焼き上がったら、少し冷ます。",
+      "8. 完成！"
+    ],
+    "prompt": "A close-up shot of a cheese gratin dish with a rich, dark, and cheesy interior. Charred pork belly and roasted garlic are visible. It's garnished with fresh herbs and topped with a sprinkle of cheese.",
+    "filename": "recipe_1796492552.jpg",
+    "date": "2026-12-05 17:43:58",
+    "timestamp": 1796492552,
+    "likes": 0,
+    "views": 237
+  },
+  {
     "id": "recipe_1796460233",
     "category": "パスタ",
     "category_ja": "パスタ",
