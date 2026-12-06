@@ -1,5 +1,54 @@
 [
   {
+    "id": "recipe_1796596616",
+    "category": "pasta",
+    "category_ja": "パスタ",
+    "title_ja": "炙りチャーシュー×濃厚焦がしにんにく醤油：悪魔のチーズパスタ！",
+    "title_en": "Spicy Roasted Pork & Garlic Cream Cheese Pasta: Devilish Cheesy Pasta!",
+    "description_ja": "炙りチャーシューの旨味と濃厚焦がしにんにく醤油が、濃厚チーズと絡み合う悪魔的なパスタ！SNSで爆発的な人気間違いなし！",
+    "description_en": "A devilishly delicious pasta combining the savory of roasted pork, the rich garlic cream cheese sauce and the creamy indulgence of cheese! A social media-worthy recipe that is sure to be a hit!",
+    "occasion_ja": "特別な夜、友人といるとき、パーティーなど、食べたい時に、これ一品で盛り上がりましょう！",
+    "occasion_en": "Perfect for special occasions with friends or a party. A one-dish wonder to elevate any meal! ",
+    "ingredients": [
+      {
+        "name": "炙りチャーシュー",
+        "amount": "1枚"
+      },
+      {
+        "name": "濃厚焦がしにんにく醤油",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "クリームチーズ",
+        "amount": "100g"
+      },
+      {
+        "name": "生クリーム",
+        "amount": "20ml"
+      },
+      {
+        "name": "パスタ",
+        "amount": "適量"
+      },
+      {
+        "name": "パルメザンチーズ",
+        "amount": "適量"
+      }
+    ],
+    "steps": [
+      "1.  炙りチャーシューを一口大に切り、濃厚焦がしにんにく醤油で味付けする。",
+      "2.  クリームチーズと生クリームを混ぜて、なめらかになるまで混ぜる。",
+      "3.  パスタを茹でる。",
+      "4.  茹で上がったパスタと、炙りチャーシュー、濃厚焦がしにんにく醤油、クリームチーズと生クリームのソースを絡めて食べる。"
+    ],
+    "prompt": "Close-up shot of a steaming pasta bowl with a slice of roasted pork, creamy cheese sauce, and a sprinkle of parmesan cheese. Glowing neon lights, and a dramatic sunset in the background. ",
+    "filename": "recipe_1796596616.jpg",
+    "date": "2026-12-06 22:38:21",
+    "timestamp": 1796596616,
+    "likes": 0,
+    "views": 331
+  },
+  {
     "id": "recipe_1796569450",
     "category": "pasta",
     "category_ja": "パスタ",
