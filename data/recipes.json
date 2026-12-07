@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1796615977",
+    "category": "デザート",
+    "category_ja": "デザート",
+    "title_ja": "バナナキャラメルブリュレ：悪魔の甘酸っぱいデザート",
+    "title_en": "Banana Caramel Brulee: An Devilishly Sweet Dessert",
+    "description_ja": "完熟バナナの甘さとキャラメルブリュレの苦味が絶妙にマッチ。まるで悪魔が作った、甘い香ばしいデザート。",
+    "description_en": "A perfect balance of banana's sweet and caramel's bitterness create a devilishly delicious dessert. It's like something a demon would create.",
+    "occasion_ja": "特別な日に、または日常の甘さに、少し悪魔的なテイストを加えたい時に",
+    "occasion_en": "For special occasions or when you want to add a little devilish sweetness to your everyday routine.",
+    "ingredients": [
+      {
+        "name": "完熟バナナ",
+        "amount": "2個"
+      },
+      {
+        "name": "キャラメル",
+        "amount": "大さじ3"
+      },
+      {
+        "name": "生クリーム",
+        "amount": "100ml"
+      },
+      {
+        "name": "バター",
+        "amount": "10g"
+      },
+      {
+        "name": "シナモン",
+        "amount": "少々"
+      }
+    ],
+    "steps": [
+      "1. バナナを薄くスライスします。",
+      "2. キャラメルをフライパンで溶かし、バナナの端を包みます。",
+      "3. バナナの表面にキャラメルを塗り、バターを加えてシナモンをふりかけます。",
+      "4. オーブンで15分ほど焼きます。表面がカリッとして、キャラメルが溶けていくのを確認したら、取り出し、冷まします。"
+    ],
+    "prompt": "Close-up shot of a dessert with caramelized bananas, a smooth, rich caramel glaze, and a warm, inviting glow in the oven",
+    "filename": "recipe_1796615977.jpg",
+    "date": "2026-12-07 04:01:28",
+    "timestamp": 1796615977,
+    "likes": 0,
+    "views": 297
+  },
+  {
     "id": "recipe_1796596616",
     "category": "pasta",
     "category_ja": "パスタ",
