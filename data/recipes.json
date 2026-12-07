@@ -1,5 +1,55 @@
 [
   {
+    "id": "recipe_1796654649",
+    "category": "パスタ",
+    "category_ja": "パスタ",
+    "title_ja": "サクサクポテトチーズクランブルパスタ！悪魔のチーズパスタ革命！",
+    "title_en": "Crispy Potato Cheese Crunch Pasta! The Revolution of Devilish Cheese Pasta!",
+    "description_ja": "サクサクポテトとクリーミーチーズの組み合わせで、悪魔的な美味しさの新しいパスタレシピを開発しました！とろけるチーズとポテトの最高のハーモニー！",
+    "description_en": "A new pasta recipe with the devilishly delicious combination of crispy potatoes and creamy cheese! The perfect harmony of melting cheese and potatoes! ",
+    "occasion_ja": " parties, family dinners, and casual weeknight meals",
+    "occasion_en": "parties, family dinners, and casual weeknight meals",
+    "ingredients": [
+      {
+        "name": "じゃがいも",
+        "amount": "1個"
+      },
+      {
+        "name": "ポテト",
+        "amount": "2個"
+      },
+      {
+        "name": "クリームチーズ",
+        "amount": "100g"
+      },
+      {
+        "name": "牛乳",
+        "amount": "50ml"
+      },
+      {
+        "name": "バジル",
+        "amount": "適量"
+      },
+      {
+        "name": "パルメザンチーズ",
+        "amount": "適量"
+      }
+    ],
+    "steps": [
+      "じゃがいもを薄切りにして、塩コショウで味付け。",
+      "ポテトは、油で揚げ、塩コショウで味付け。",
+      "ボウルにクリームチーズと牛乳を入れ、バジルとパルメザンチーズを加えて混ぜ合わせる。",
+      "フライパンにパスタを入れ、水を少し加えて、パスタが茹で上がるまで待つ。",
+      "揚げたポテトとチーズソースをパスタに加え、混ぜ合わせ、皿に盛り付ける"
+    ],
+    "prompt": "Close up photo of a pasta dish with crispy potato, cheese, and basil, in a warm and inviting light. The pasta is surrounded by a cheese sauce with a vibrant orange color.",
+    "filename": "recipe_1796654649.jpg",
+    "date": "2026-12-07 14:45:31",
+    "timestamp": 1796654649,
+    "likes": 0,
+    "views": 218
+  },
+  {
     "id": "recipe_1796615977",
     "category": "デザート",
     "category_ja": "デザート",
