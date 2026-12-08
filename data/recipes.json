@@ -1,5 +1,46 @@
 [
   {
+    "id": "recipe_1796702324",
+    "category": "dessert",
+    "category_ja": "デザート",
+    "title_ja": "黒蜜きな粉もちもちアイス パフェ",
+    "title_en": "Black Sesame Kinako Mochi Ice Cream Parfait",
+    "description_ja": "黒蜜きな粉の組み合わせは意外性抜群！もちもちアイスに、黒蜜ソース、きな粉のトッピングで、まさに悪魔的な美味しさの極上パフェが完成！",
+    "description_en": "The unexpected combination of black sesame and kinako creates a delightful contrast! This parfait features a soft and chewy mochi ice cream, layered with black sugar syrup and kinako powder, delivering an incredibly delicious, unique flavor experience.",
+    "occasion_ja": "特別な日にぴったり！",
+    "occasion_en": "Perfect for special occasions!",
+    "ingredients": [
+      {
+        "name": "もちもちアイス",
+        "amount": "1個"
+      },
+      {
+        "name": "黒蜜",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "きな粉",
+        "amount": "適量"
+      },
+      {
+        "name": "トッピング",
+        "amount": "お好みで"
+      }
+    ],
+    "steps": [
+      "もちもちアイスを皿に盛り付けます。",
+      "黒蜜を溶かして、その中にきな粉を混ぜ合わせます。",
+      "黒蜜ソースをアイスの上にたっぷりつけます。",
+      "お好みで、トッピングを加えて完成です。"
+    ],
+    "prompt": "Close-up shot of a parfait with black sesame and kinako ice cream topped with a drizzle of black sugar syrup. The ice cream is in a glass and has a creamy texture. The background is blurred and dark",
+    "filename": "recipe_1796702324.jpg",
+    "date": "2026-12-08 04:00:27",
+    "timestamp": 1796702324,
+    "likes": 0,
+    "views": 444
+  },
+  {
     "id": "recipe_1796654649",
     "category": "パスタ",
     "category_ja": "パスタ",
