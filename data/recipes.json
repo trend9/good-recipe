@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1796742633",
+    "category": "side",
+    "category_ja": "サイド",
+    "title_ja": "サクサクポテトチーズの悪魔的甘辛スパイス炒め",
+    "title_en": "Slippery Spiced Fried Potatoes with Creamy Cheese Sauce",
+    "description_ja": "サクサク食感のポテトとクリーミーチーズソースの組み合わせで、悪魔的甘辛スパイスの香ばしさに、食欲をそそる一品に進化！",
+    "description_en": "A devilishly delicious twist on the classic combination of crunchy potato and creamy cheese sauce with a smoky and sweet kick from a unique spicy twist.",
+    "occasion_ja": "パーティーやBBQ、お酒のおつまみにもぴったり",
+    "occasion_en": "A great side dish for parties, BBQ, or as an appetizer",
+    "ingredients": [
+      {
+        "name": "じゃがいも",
+        "amount": "2個"
+      },
+      {
+        "name": "マヨネーズ",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "チーズ",
+        "amount": "100g"
+      },
+      {
+        "name": "スパイス",
+        "amount": "お好み"
+      },
+      {
+        "name": "塩コショウ",
+        "amount": "少々"
+      }
+    ],
+    "steps": [
+      "じゃがいもを1cm幅に切る。",
+      "マヨネーズとスパイスを加えて混ぜる。",
+      "じゃがいもを油で揚げる。",
+      "揚げたじゃがいもをチーズソースで包み、焼き上げる。"
+    ],
+    "prompt": "Close-up shot of a fried potato dish with cheese sauce, with a smoky and sweet spices aroma, vibrant and delicious-looking. Ghibli style illustration.",
+    "filename": "recipe_1796742633.jpg",
+    "date": "2026-12-08 15:12:30",
+    "timestamp": 1796742633,
+    "likes": 0,
+    "views": 352
+  },
+  {
     "id": "recipe_1796702324",
     "category": "dessert",
     "category_ja": "デザート",
