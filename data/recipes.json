@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1796825165",
+    "category": "dessert",
+    "category_ja": "デザート",
+    "title_ja": "黒蜜きな粉もちもちアイスに、秘密のスパイス！",
+    "title_en": "Black Honey Kinako Mochi Ice with a Secret Spice Twist!",
+    "description_ja": "黒蜜きな粉もちもちアイスに、意外なスパイスを加え、悪魔的な甘酸っぱさと食感を味わえる、斬新なデザートレシピ。SNS映えも抜群！",
+    "description_en": "A twist on the classic black honey kinako mochi ice with a secret spice. This unique dessert will have you craving for more with a blast of both sweet and savory. It's also perfect for social media! ",
+    "occasion_ja": "友人とのおもてなしに、特別なデザートを演出したいとき",
+    "occasion_en": "Perfect for impressing your friends with a unique dessert at your next gathering.",
+    "ingredients": [
+      {
+        "name": "黒蜜",
+        "amount": "適量"
+      },
+      {
+        "name": "きな粉",
+        "amount": "適量"
+      },
+      {
+        "name": "もちもちアイス",
+        "amount": "適量"
+      },
+      {
+        "name": "塩",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "黒胡椒",
+        "amount": "少々"
+      }
+    ],
+    "steps": [
+      "1. きな粉と黒蜜を混ぜて、もちもちアイスに塗る。",
+      "2. 砂糖と黒胡椒を混ぜて、塩で味を調える。",
+      "3. 混ぜ合わせた材料をアイスに広げ、完成！",
+      "4. 上手に盛り付ければ、SNS映えも期待できる。"
+    ],
+    "prompt": "Close-up photo of the black honey kinako mochi ice with a sprinkle of black pepper. The ice is covered in a thin layer of black honey kinako and looks beautiful and delicious.",
+    "filename": "recipe_1796825165.jpg",
+    "date": "2026-12-09 14:07:16",
+    "timestamp": 1796825165,
+    "likes": 0,
+    "views": 399
+  },
+  {
     "id": "recipe_1796780299",
     "category": "pasta",
     "category_ja": "パスタ",
