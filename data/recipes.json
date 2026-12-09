@@ -1,5 +1,62 @@
 [
   {
+    "id": "recipe_1796780299",
+    "category": "pasta",
+    "category_ja": "パスタ",
+    "title_ja": "サーモン×アボカド・唐辛子タルタルパスタ",
+    "title_en": "Salmon & Avocado Chili-Lime Pasta",
+    "description_ja": "酸辣な唐辛子のスパイスが効いた、サーモンとアボカドのタルタルがパスタに合う！異国情緒あふれる悪魔的な美味しさに、あなたも魅了されるでしょう！",
+    "description_en": "An exotic, devilishly delicious twist on pasta with spicy chili-lime salmon and avocado tartare.  Prepare for an unforgettable culinary experience! ",
+    "occasion_ja": "特別な夜、パーティーにもぴったり",
+    "occasion_en": "Perfect for a special night or party",
+    "ingredients": [
+      {
+        "name": "パスタ",
+        "amount": "200g"
+      },
+      {
+        "name": "サーモン",
+        "amount": "200g"
+      },
+      {
+        "name": "アボカド",
+        "amount": "1個"
+      },
+      {
+        "name": "唐辛子",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "レモン汁",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "オリーブオイル",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "塩",
+        "amount": "少々"
+      },
+      {
+        "name": "コショウ",
+        "amount": "少々"
+      }
+    ],
+    "steps": [
+      "1. パスタを茹でる。",
+      "2. サーモンを一口大に切り、塩コショウで味付け。",
+      "3. アボカドは石づきを取り除き、大きめのスライスにする。",
+      "4. スライスしたサーモンとアボカドを混ぜ、唐辛子とレモン汁、オリーブオイルで味付け。パスタに盛り付ける。"
+    ],
+    "prompt": "Close up shot of pasta with salmon and avocado tartare, surrounded by fresh herbs and lemon wedges. Vibrant colors and exotic flavors captured in a studio-style photo.",
+    "filename": "recipe_1796780299.jpg",
+    "date": "2026-12-09 01:40:04",
+    "timestamp": 1796780299,
+    "likes": 0,
+    "views": 255
+  },
+  {
     "id": "recipe_1796742633",
     "category": "side",
     "category_ja": "サイド",
