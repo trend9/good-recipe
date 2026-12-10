@@ -1,5 +1,54 @@
 [
   {
+    "id": "recipe_1796880429",
+    "category": "side",
+    "category_ja": "サイド",
+    "title_ja": "ガーリックバター × ぷりぷり海老ピラフ：悪魔の旨味海賊！",
+    "title_en": "Garlic Butter Shrimp Fried Rice: A Pirate's Delight of Flavor!",
+    "description_ja": "ぷりぷり海老とガーリックバターの香ばしいピラフ！甘辛で濃厚な旨味が爆発！まるで海賊の宝を掘り出されたような、忘れられない味を体験しよう。",
+    "description_en": "Shrimp fried rice with garlic butter flavor.  A taste explosion of sweetness, savory, and the richness of shrimp. A pirate's treasure awaits you in every bite! ",
+    "occasion_ja": " parties, dinner, game day, get-together",
+    "occasion_en": "Parties, dinner, game day, get-togethers",
+    "ingredients": [
+      {
+        "name": "ぷりぷり海老",
+        "amount": "200g"
+      },
+      {
+        "name": "ガーリックバター",
+        "amount": "50g"
+      },
+      {
+        "name": "白米",
+        "amount": "150g"
+      },
+      {
+        "name": "玉ねぎ",
+        "amount": "1個"
+      },
+      {
+        "name": "にんにく",
+        "amount": "1チューブ"
+      },
+      {
+        "name": "醤油",
+        "amount": "大さじ2"
+      }
+    ],
+    "steps": [
+      "1.  海老は一口サイズに切る。ガーリックバターと混ぜる。",
+      "2.  玉ねぎは薄切りにする。にんにくはみじん切りにする。",
+      "3.  鍋に白米と水を入れ、中火で炊く。",
+      "4.  炊けた白米と海老、にんにく、玉ねぎを鍋に投入し、醤油を溶かしながら炒め合わせる。"
+    ],
+    "prompt": "Close-up shot of a steaming pan filled with rice and shrimp.  Red onion, garlic butter, and shrimp are arranged beautifully on the rice. A side of chopsticks and a plate with spices are placed beside the pan.",
+    "filename": "recipe_1796880429.jpg",
+    "date": "2026-12-10 05:28:59",
+    "timestamp": 1796880429,
+    "likes": 0,
+    "views": 327
+  },
+  {
     "id": "recipe_1796825165",
     "category": "dessert",
     "category_ja": "デザート",
