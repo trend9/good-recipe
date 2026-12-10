@@ -1,5 +1,54 @@
 [
   {
+    "id": "recipe_1796939404",
+    "category": "パスタ",
+    "category_ja": "パスタ",
+    "title_ja": "明太子 × レモンクリーム生パスタ：悪魔の爽やか風！",
+    "title_en": "Spicy Lemon Cream Pasta with Spicy Tuna: A Devilish Delight!",
+    "description_ja": "普通の明太子パスタに、レモンの酸味と、スパイシーな魚介の旨味を加えた、悪魔的な爽やかパスタ。見た目も鮮やかで、味も驚愕の一皿に仕上がります！",
+    "description_en": "A devilishly delicious, refreshing pasta that combines spicy tuna and lemon cream sauce, bringing a unique, bright, and tangy flavor to classic明太子 pasta!  ",
+    "occasion_ja": "パーティーや、特別な日にぴったりな、悪魔的な美味しさのパスタ料理。",
+    "occasion_en": "A devilishly delicious pasta for parties or special occasions, with a unique and exciting taste.",
+    "ingredients": [
+      {
+        "name": "明太子",
+        "amount": "100g"
+      },
+      {
+        "name": "生パスタ",
+        "amount": "100g"
+      },
+      {
+        "name": "レモン",
+        "amount": "1個"
+      },
+      {
+        "name": "マヨネーズ",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "魚介類の旨味調味料",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "ごま油",
+        "amount": "大さじ1"
+      }
+    ],
+    "steps": [
+      "パスタを茹でる。",
+      "レモン汁とマヨネーズ、魚介類の旨味調味料とごま油を混ぜる。",
+      "茹で上がったパスタをレモンクリームソースで和え、明太子と混ぜる。",
+      "お好みで、唐辛子やネギなどを添える。"
+    ],
+    "prompt": "Close-up image of a steaming serving of the spicy lemon cream pasta with tuna, garnished with red pepper flakes, and a lemon wedge.",
+    "filename": "recipe_1796939404.jpg",
+    "date": "2026-12-10 21:51:25",
+    "timestamp": 1796939404,
+    "likes": 0,
+    "views": 217
+  },
+  {
     "id": "recipe_1796880429",
     "category": "side",
     "category_ja": "サイド",
