@@ -1,5 +1,58 @@
 [
   {
+    "id": "recipe_1796988168",
+    "category": "pasta",
+    "category_ja": "パスタ",
+    "title_ja": "明太子 × レモンクリーム生パスタ！悪魔の爽やか風！ ＋ 濃厚チーズクランブル！",
+    "title_en": "Spicy Creamy Lemon Pasta with Cheesy Crust-Grilled Cheese",
+    "description_ja": "爽やかなレモンクリームソースと明太子が、濃厚チーズクランブルで、まるで悪魔のケーキみたい！ 意外な組み合わせで、衝撃の味覚を体験せよ！",
+    "description_en": "Lemon cream sauce and spicy tuna paste combine with cheesy crust-grilled cheese for a unique and delicious experience! This unexpected combination will surely shock your taste buds.",
+    "occasion_ja": "パーティー、特別な夜、普段から楽しめる特別な一品！",
+    "occasion_en": "Party, special occasions, a special dish for everyday enjoyment.",
+    "ingredients": [
+      {
+        "name": "明太子",
+        "amount": "150g"
+      },
+      {
+        "name": "生パスタ",
+        "amount": "100g"
+      },
+      {
+        "name": "レモン汁",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "クリームチーズ",
+        "amount": "100g"
+      },
+      {
+        "name": "グラナ多発",
+        "amount": "50g"
+      },
+      {
+        "name": "パプリカ",
+        "amount": "1個"
+      },
+      {
+        "name": "チーズ",
+        "amount": "100g"
+      }
+    ],
+    "steps": [
+      "1. 明太子の辛さを抑え、レモン汁でレモンクリームソースを作ります。明太子とレモン汁を混ぜ合わせ、クリームチーズを加え、なめらかになるまで混ぜます。",
+      "2. パプリカを薄切りにして、レモンクリームソースと混ぜ合わせ、パスタを茹でます。",
+      "3. グラナ多発を加え、チーズクランブルを作る。チーズとグラナ多発を混ぜ、軽く焼きます。",
+      "4. 生パスタとレモンクリームソースを混ぜ、チーズクランブルをトッピングします。チーズクランブルでパスタを包み込み、最後に炙りチーズを乗せて、悪魔的な風味に仕上げます。"
+    ],
+    "prompt": "Close-up shot of the pasta dish with cheesy crust-grilled cheese, topped with cheese crumbles, and a sprinkle of lemon zest. The pasta should be beautifully cooked with a creamy sauce and a hint of lemon zest.",
+    "filename": "recipe_1796988168.jpg",
+    "date": "2026-12-11 11:23:49",
+    "timestamp": 1796988168,
+    "likes": 0,
+    "views": 229
+  },
+  {
     "id": "recipe_1796939404",
     "category": "パスタ",
     "category_ja": "パスタ",
