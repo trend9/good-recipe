@@ -1,5 +1,54 @@
 [
   {
+    "id": "recipe_1797051570",
+    "category": "dessert",
+    "category_ja": "デザート",
+    "title_ja": "悪魔的バナナキャラメルブリュレ  ：甘酸っぱく、濃厚なデザート！",
+    "title_en": "Banana Caramel Brulee Dessert: A Sweet & Tangy Dessert Explosion!",
+    "description_ja": "甘酸っぱく、濃厚なキャラメルブリュレのデザート！ 完熟バナナを贅沢に使用した、悪魔的な美味しさ！",
+    "description_en": "A sweet and tangy dessert with caramelized bananas! This is a decadent dessert with a unique and exciting flavor! ",
+    "occasion_ja": "特別な日には、この悪魔的バナナキャラメルブリュレで優雅な時間を過ごしましょう！",
+    "occasion_en": "Enjoy this devilishly delicious banana caramel brulee for a special occasion! ",
+    "ingredients": [
+      {
+        "name": "完熟バナナ",
+        "amount": "2本"
+      },
+      {
+        "name": "キャラメル",
+        "amount": "100g"
+      },
+      {
+        "name": "バター",
+        "amount": "50g"
+      },
+      {
+        "name": "生クリーム",
+        "amount": "200ml"
+      },
+      {
+        "name": "砂糖",
+        "amount": "20g"
+      },
+      {
+        "name": "塩",
+        "amount": "小さじ1/2"
+      }
+    ],
+    "steps": [
+      "完熟バナナを一口大に切り、100gのキャラメルとバターを混ぜて、バナナの表面に塗ります。",
+      "オーブンを180度に予熱します。",
+      "バナナをオーブンで15分ほど焼きます。",
+      "焼いたバナナをキャラメルソースで包み、生クリームと砂糖で甘味を加え、塩で味を調えます。"
+    ],
+    "prompt": "Close-up shot of a plate of caramelized bananas with a creamy custard on top, lit by warm light, with a beautiful, rustic texture.",
+    "filename": "recipe_1797051570.jpg",
+    "date": "2026-12-12 05:00:41",
+    "timestamp": 1797051570,
+    "likes": 0,
+    "views": 410
+  },
+  {
     "id": "recipe_1796988168",
     "category": "pasta",
     "category_ja": "パスタ",
