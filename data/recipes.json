@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1797107172",
+    "category": "side",
+    "category_ja": "サイド",
+    "title_ja": "炙りチャーシュー × 濃厚焦がしにんにく醤油 :  悪魔の旨味爆発！",
+    "title_en": "Smoked Char Siu x Rich Garlic Pepper Sauce: Devilishly Delicious Flavor Explosion!",
+    "description_ja": "炙りチャーシューと濃厚焦がしにんにく醤油を組み合わせ、悪魔的な旨味と香ばしさを一層引き立てる！ 意外な組み合わせが口いっぱいに広がる、このレシピで、美味しい発見を！",
+    "description_en": "Smoked char siu and rich garlic pepper sauce are combined to create a devilishly delicious flavor explosion! An unexpected combination delivers a mouthwatering flavor experience you won't soon forget.",
+    "occasion_ja": "パーティーやBBQにぴったり！",
+    "occasion_en": "Perfect for parties and BBQ!",
+    "ingredients": [
+      {
+        "name": "炙りチャーシュー",
+        "amount": "適量"
+      },
+      {
+        "name": "濃厚焦がしにんにく醤油",
+        "amount": "適量"
+      },
+      {
+        "name": "醤油",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "みりん",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "水",
+        "amount": "100ml"
+      }
+    ],
+    "steps": [
+      "1. 炙りチャーシューを一口サイズにカット。",
+      "2. 濃厚焦がしにんにく醤油を、醤油とみりんを加えたタレに混ぜる。",
+      "3. 焦がしにんにく醤油タレをチャーシューに塗り、冷蔵庫で10分程度冷やす。",
+      "4. 冷えたチャーシューに、タレを塗って、お好みの皿に盛り付ける。"
+    ],
+    "prompt": "Close-up photo of char siu with rich garlic pepper sauce, grilled char siu, smoky, delicious, flavorful",
+    "filename": "recipe_1797107172.jpg",
+    "date": "2026-12-12 20:27:08",
+    "timestamp": 1797107172,
+    "likes": 0,
+    "views": 372
+  },
+  {
     "id": "recipe_1797051570",
     "category": "dessert",
     "category_ja": "デザート",
