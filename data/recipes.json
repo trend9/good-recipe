@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1797152410",
+    "category": "pasta",
+    "category_ja": "パスタ",
+    "title_ja": "悪魔の明太子クリームチーズパスタ：レモンとチーズの爽やか風！",
+    "title_en": "Devilish Cream Cheese Pasta with Lemon and Cheese: A Delightful Symphony of Sharpness!",
+    "description_ja": "明太子とチーズの濃厚な味わいが、爽やかなレモンの酸味で引き立ちます。濃厚なクリームチーズとレモンの爽やかさを体験してください。",
+    "description_en": "A devilishly delicious cream cheese pasta with lemon and cheese. The intense cream cheese and lemon flavors will make your taste buds sing a joyful chorus.",
+    "occasion_ja": "パーティーやディナーに最適な悪魔的な一品",
+    "occasion_en": "A perfect dish for parties or dinner, a devilishly delicious recipe.",
+    "ingredients": [
+      {
+        "name": "明太子",
+        "amount": "1 boîtes"
+      },
+      {
+        "name": "生クリームチーズ",
+        "amount": "100g"
+      },
+      {
+        "name": "レモン汁",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "パルメザンチーズ",
+        "amount": "適量"
+      },
+      {
+        "name": "パスタ",
+        "amount": "適量"
+      }
+    ],
+    "steps": [
+      "明太子を細かく刻み、生クリームチーズとレモン汁で和える。",
+      "パスタを茹で、水気を切る。",
+      "パスタに明太子クリームチーズソースを混ぜ合わせる。",
+      "レモン汁を添えて、お好みでパルメザンチーズをトッピングして完成。"
+    ],
+    "prompt": "Close-up shot of devilishly delicious cream cheese pasta with lemon and cheese. A creamy, cheesy and tangy pasta with a hint of lemon. The cheese is rich and full of flavor.  A beautiful and elegant pasta dish.",
+    "filename": "recipe_1797152410.jpg",
+    "date": "2026-12-13 09:01:28",
+    "timestamp": 1797152410,
+    "likes": 0,
+    "views": 182
+  },
+  {
     "id": "recipe_1797107172",
     "category": "side",
     "category_ja": "サイド",
