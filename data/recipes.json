@@ -1,5 +1,54 @@
 [
   {
+    "id": "recipe_1797208657",
+    "category": "丼",
+    "category_ja": "丼物",
+    "title_ja": "とろとろ卵の悪魔的麻婆豆腐丼",
+    "title_en": "Spicy Tofu Udon Bowl with Creamy Egg",
+    "description_ja": "とろとろ卵と旨辛麻婆豆腐の組み合わせが、まさに悪魔的な美味しさ！一口食べたら、虜になる一品です。",
+    "description_en": "A spicy and creamy bowl of Udon with a creamy egg. You will be surprised at the perfect combination of flavors and textures. You can't resist this delicious bowl.",
+    "occasion_ja": "食欲の秋にぴったりな、特別な一皿!",
+    "occasion_en": "An ideal dish for the fall season, perfect for a special occasion",
+    "ingredients": [
+      {
+        "name": "Udon Noodles",
+        "amount": "200g"
+      },
+      {
+        "name": "Spicy Ground Tofu",
+        "amount": "100g"
+      },
+      {
+        "name": "Japanese Egg",
+        "amount": "1"
+      },
+      {
+        "name": "Soy Sauce",
+        "amount": "2 tbsp"
+      },
+      {
+        "name": "Sesame Oil",
+        "amount": "1 tsp"
+      },
+      {
+        "name": "Green Onion",
+        "amount": "1 small bunch"
+      }
+    ],
+    "steps": [
+      "1. Udon Noodles: Cook Udon noodles according to package instructions. Drain and set aside.",
+      "2. Spicy Tofu: In a separate bowl, combine Ground Tofu with Soy Sauce, Sesame Oil, and a pinch of salt. Heat a pan over medium-high heat, add the tofu mixture, and stir fry until well combined and cooked through. Set aside.",
+      "3. Egg: Gently crack an egg and add it to the pan with the cooked tofu. Scramble the egg while stirring, allowing the yolk to flow through. Remove the egg from the pan and set aside.",
+      "4. Assemble: Combine the cooked Udon noodles with the Spicy Tofu, and top with the scrambled egg. Garnish with green onions. Enjoy your delicious and visually appealing bowl of devilish Udon!"
+    ],
+    "prompt": "Close-up of a spicy tofu udon bowl with a creamy egg, vibrant and colorful, Ghibli style",
+    "filename": "recipe_1797208657.jpg",
+    "date": "2026-12-14 00:38:56",
+    "timestamp": 1797208657,
+    "likes": 0,
+    "views": 210
+  },
+  {
     "id": "recipe_1797152410",
     "category": "pasta",
     "category_ja": "パスタ",
