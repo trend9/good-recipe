@@ -1,5 +1,54 @@
 [
   {
+    "id": "recipe_1797337586",
+    "category": "pasta",
+    "category_ja": "パスタ",
+    "title_ja": "明太子 × レモンクリーム生パスタ：悪魔の爽やか風！+濃厚チーズクランブル！",
+    "title_en": "Devilishly Refreshing Lemon Cream Pasta with Spicy Cheese Crumble",
+    "description_ja": "悪魔的な美味しさ！明太子とレモンの爽やかさと、濃厚チーズのクランブルが、意外性と美味しさを爆発させます。家庭で簡単に作れる、特別な一品を作り出すレシピ！",
+    "description_en": "A devilishly refreshing take on the classic lemon cream pasta, this recipe combines the tangy goodness of lemon cream with the spicy kick of cheese and crumble! Perfect for those who love unique and delicious meals, this dish is surprisingly simple to make at home.",
+    "occasion_ja": "特別な日には、特別な料理を。",
+    "occasion_en": "Perfect for special occasions, try this unique and delicious dish!",
+    "ingredients": [
+      {
+        "name": "明太子",
+        "amount": "100g"
+      },
+      {
+        "name": "生パスタ",
+        "amount": "200g"
+      },
+      {
+        "name": "レモン汁",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "クリームチーズ",
+        "amount": "100g"
+      },
+      {
+        "name": "チーズ",
+        "amount": "20g"
+      },
+      {
+        "name": "バター",
+        "amount": "大さじ1"
+      }
+    ],
+    "steps": [
+      "1. 明太子の旨味を活かす！: 明太子を細かく刻んで、別容器に！",
+      "2. レモンの爽やかさとチーズの濃厚さを融合: レモン汁とクリームチーズを混ぜ、パスタに混ぜ込む。",
+      "3. チーズクランブル:  チーズを細かく刻んで、バターを加え、混ぜる。",
+      "4. 完成: 生パスタを茹で、レモンクリームソースとチーズクランブルを混ぜる。"
+    ],
+    "prompt": "A close-up shot of a steaming plate of pasta with lemon cream sauce, crumbled cheese, and a sprinkle of paprika. The pasta is cooked al dente and the cheese has a golden color. The whole dish is in a warm and inviting lighting style",
+    "filename": "recipe_1797337586.jpg",
+    "date": "2026-12-15 12:29:23",
+    "timestamp": 1797337586,
+    "likes": 0,
+    "views": 358
+  },
+  {
     "id": "recipe_1797208657",
     "category": "丼",
     "category_ja": "丼物",
