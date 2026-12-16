@@ -1,5 +1,46 @@
 [
   {
+    "id": "recipe_1797464664",
+    "category": "メイン",
+    "category_ja": "メイン料理",
+    "title_ja": "極厚カツ × 特製ハニーマスタード：悪魔の甘辛極厚カツ！",
+    "title_en": "Extreme Honey Mustard Pork Cutlet: Devilish Sweet and Spicy Pork Cutlet!",
+    "description_ja": "極厚カツに、甘辛マスタードソースをたっぷり絡めて焼いた、悪魔的な美味しさと食欲をそそる一品。一口食べたら、虜になること間違いなし！",
+    "description_en": "Baked to crispy perfection, our devilishly good pork cutlet is coated in a sweet and spicy honey mustard sauce. Prepare to be smitten! ",
+    "occasion_ja": "パーティーやBBQ、特別な日に！",
+    "occasion_en": "For parties, BBQ gatherings, or special occasions!",
+    "ingredients": [
+      {
+        "name": "極厚カツ",
+        "amount": "1個"
+      },
+      {
+        "name": "特製ハニーマスタードソース",
+        "amount": "適量"
+      },
+      {
+        "name": "薄力粉",
+        "amount": "適量"
+      },
+      {
+        "name": "油",
+        "amount": "適量"
+      }
+    ],
+    "steps": [
+      "極厚カツを薄力粉で軽く衣を付けて、油で揚げ焼きにする。",
+      "特製ハニーマスタードソースをたっぷり絡めて、食べごたえ抜群の悪魔的な味わいを完成させる。",
+      "揚げ焼きした極厚カツは、ハニーマスタードソースで絡めて食べても美味しいが、お好みでレモン汁を加えても美味しい。",
+      "甘辛マスタードソースとレモン汁の組み合わせは、極厚カツの美味しさを引き立てる最高の相性だ。"
+    ],
+    "prompt": "Close up of a sizzling pork cutlet with a sweet and spicy glaze, surrounded by a delicious pool of honey mustard sauce. The cutlet is crispy and juicy, reflecting the vibrant colors of the sauce. ",
+    "filename": "recipe_1797464664.jpg",
+    "date": "2026-12-16 23:45:20",
+    "timestamp": 1797464664,
+    "likes": 0,
+    "views": 287
+  },
+  {
     "id": "recipe_1797443202",
     "category": "パスタ",
     "category_ja": "パスタ",
