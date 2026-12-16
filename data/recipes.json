@@ -1,5 +1,54 @@
 [
   {
+    "id": "recipe_1797402008",
+    "category": "丼",
+    "category_ja": "丼",
+    "title_ja": "悪魔的麻婆豆腐丼！とろとろ卵が超激辛に！",
+    "title_en": "Spicy & Creamy Egg Over Spicy Sichuan Tofu Bowl!",
+    "description_ja": "悪魔的な麻婆豆腐の美味しさを更に引き立てる、とろとろ卵で超激辛に！ご飯の表面に卵を乗せて、インパクト抜群の食感を演出！",
+    "description_en": "Amplify the deliciousness of spicy Sichuan tofu in a bowl topped with a smooth, creamy, poached egg for a truly explosive flavor experience! ",
+    "occasion_ja": "辛いものが好きな方におすすめ！",
+    "occasion_en": "Perfect for those who love spicy food!",
+    "ingredients": [
+      {
+        "name": "豆腐",
+        "amount": "200g"
+      },
+      {
+        "name": "唐辛子",
+        "amount": "適量"
+      },
+      {
+        "name": "にんにく",
+        "amount": "2かけ"
+      },
+      {
+        "name": "卵",
+        "amount": "2個"
+      },
+      {
+        "name": "麻婆豆腐ソース",
+        "amount": "適量"
+      },
+      {
+        "name": "ご飯",
+        "amount": "1合"
+      }
+    ],
+    "steps": [
+      "豆腐は一口大に切り、唐辛子とにんにくをすりおろします。",
+      "フライパンに麻婆豆腐ソースと豆腐、にんにくと唐辛子を投入し、弱火で炒めます。",
+      "ご飯に卵を乗せて、全体を混ぜ合わせます。",
+      "器に盛って完成！"
+    ],
+    "prompt": "Spicy tofu bowl with a poached egg on top, showcasing a bold and vibrant aesthetic",
+    "filename": "recipe_1797402008.jpg",
+    "date": "2026-12-16 06:21:13",
+    "timestamp": 1797402008,
+    "likes": 0,
+    "views": 228
+  },
+  {
     "id": "recipe_1797337586",
     "category": "pasta",
     "category_ja": "パスタ",
