@@ -1,5 +1,54 @@
 [
   {
+    "id": "recipe_1797443202",
+    "category": "パスタ",
+    "category_ja": "パスタ",
+    "title_ja": "サクサクポテトチーズクリームパスタ：悪魔的旨味爆発！",
+    "title_en": "Spicy Creamy Potato Pasta: Devilish Flavor Explosion!",
+    "description_ja": "サクサク食感のポテトとクリーミーチーズソースが、悪魔的旨味で爆発！まるで悪魔の舌に、刺激的な美味しさをもたらす。",
+    "description_en": "A devilishly spicy and creamy potato pasta dish that will send your tastebuds into overdrive!  Enjoy the addictive taste of the crispy potato, and a creamy cheese sauce.",
+    "occasion_ja": "特別な日のお昼ご飯、パーティーなど、悪魔的な美味しさで盛り上げて、ゲストを魅了しましょう！",
+    "occasion_en": "Perfect for parties or special occasions! This devilishly delicious pasta will bring out the best in your gathering! ",
+    "ingredients": [
+      {
+        "name": "じゃがいも",
+        "amount": "2個"
+      },
+      {
+        "name": "ポテトチップス",
+        "amount": "適量"
+      },
+      {
+        "name": "クリームチーズ",
+        "amount": "100g"
+      },
+      {
+        "name": "牛乳",
+        "amount": "50ml"
+      },
+      {
+        "name": "塩コショウ",
+        "amount": "適量"
+      },
+      {
+        "name": "バター",
+        "amount": "大さじ1"
+      }
+    ],
+    "steps": [
+      "じゃがいもを湯に張って、柔らかくなるまで煮ます。",
+      "じゃがいもを潰し、ポテトチップスを混ぜます。",
+      "クリームチーズ、牛乳、塩コショウで、なめらかになるまで混ぜます。",
+      "フライパンにバターを熱し、ポテトチーズソースを炒め、お好みで、塩コショウで調整します。"
+    ],
+    "prompt": "Close-up shot of devilishly delicious potato pasta with a creamy cheese sauce and sprinkle of cheese. Vibrant colors of ingredients, steam and smoke effect, in a dark background.",
+    "filename": "recipe_1797443202.jpg",
+    "date": "2026-12-16 17:48:03",
+    "timestamp": 1797443202,
+    "likes": 0,
+    "views": 215
+  },
+  {
     "id": "recipe_1797402008",
     "category": "丼",
     "category_ja": "丼",
