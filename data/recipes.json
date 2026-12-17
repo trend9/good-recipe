@@ -1,5 +1,54 @@
 [
   {
+    "id": "recipe_1797528782",
+    "category": "pasta",
+    "category_ja": "パスタ",
+    "title_ja": "悪魔的なサーモンとアボカドの甘酸っぱい風味が爆発する！タルタルパスタ",
+    "title_en": "Explosive Tangy Salmon and Avocado Pasta with a Creamy Garlic Sauce",
+    "description_ja": "意外な組み合わせで生まれた、悪魔的美味しさ！サーモンとアボカドのタルタルをパスタに絡め、甘酸っぱさとクリーミーなコクが爆発する！",
+    "description_en": "An unexpected yet delicious creation! Creamy, tangy salmon and avocado pasta with a cheesy, garlicky sauce. It's a culinary explosion of flavors!",
+    "occasion_ja": "パーティーや特別な日におすすめ！",
+    "occasion_en": "Perfect for parties and special occasions!",
+    "ingredients": [
+      {
+        "name": "サーモン",
+        "amount": "200g"
+      },
+      {
+        "name": "アボカド",
+        "amount": "1個"
+      },
+      {
+        "name": "パスタ",
+        "amount": "150g"
+      },
+      {
+        "name": "マヨネーズ",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "レモン汁",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "ガーリック粉",
+        "amount": "少々"
+      }
+    ],
+    "steps": [
+      "1. サーモンは塩コショウで下味をつけ、1cm幅に切る。アボカドは皮を剥き、種を取り除き、大きめなスライスにする。",
+      "2. パスタはたっぷりの水で沸騰させ、アルデンテになるまで茹でる。",
+      "3. フライパンに、マヨネーズ、レモン汁、ガーリック粉を入れて、弱火で混ぜる。",
+      "4. 茹で上がったパスタをフライパンに加え、溶かしバターを少し加え、全体を絡める。"
+    ],
+    "prompt": "A close-up shot of a pasta dish with salmon and avocado, the sauce is creamy and green, garnished with parsley.",
+    "filename": "recipe_1797528782.jpg",
+    "date": "2026-12-17 17:34:24",
+    "timestamp": 1797528782,
+    "likes": 0,
+    "views": 166
+  },
+  {
     "id": "recipe_1797506833",
     "category": "side/snack",
     "category_ja": "サイド/スナック",
