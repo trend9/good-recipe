@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1797506833",
+    "category": "side/snack",
+    "category_ja": "サイド/スナック",
+    "title_ja": "悪魔的麻婆豆腐丼 × ふわとろ卵：とろろの甘辛地獄！",
+    "title_en": "Spicy Mapo Tofu Bowl with Fluffy Egg: A Heavenly Spicy Hell!",
+    "description_ja": "麻婆豆腐の辛さと、ふわとろ卵の甘みが融合！  まるで地獄の食べ物に、舌に衝撃を与える！  ",
+    "description_en": "Spicy Mapo Tofu meets fluffy egg for a heavenly spicy explosion!  Prepare your taste buds for a shockingly delicious experience!",
+    "occasion_ja": "辛いものが食べたい時に、お酒のおつまみにも最適な一品",
+    "occasion_en": "Perfect for those who crave spicy food and a fun side dish to accompany a drink",
+    "ingredients": [
+      {
+        "name": "麻婆豆腐",
+        "amount": "1合"
+      },
+      {
+        "name": "卵",
+        "amount": "2個"
+      },
+      {
+        "name": "塩",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "黒胡椒",
+        "amount": "少々"
+      },
+      {
+        "name": "醤油",
+        "amount": "大さじ1"
+      }
+    ],
+    "steps": [
+      "1. 麻婆豆腐を煮込む。",
+      "2. 卵を割って、塩と黒胡椒を振る。",
+      "3.  卵を豆腐の煮汁に混ぜる。",
+      "4.  器に盛り付けて、お好みで唐辛子で辛味を調整。"
+    ],
+    "prompt": "Close-up shot of a bowl of Spicy Mapo Tofu with fluffy egg in a Japanese bowl, steam and steam rising from the egg, dark and rich sauce in the bowl, slightly blurred background",
+    "filename": "recipe_1797506833.jpg",
+    "date": "2026-12-17 11:28:21",
+    "timestamp": 1797506833,
+    "likes": 0,
+    "views": 231
+  },
+  {
     "id": "recipe_1797481112",
     "category": "side",
     "category_ja": "サイド",
