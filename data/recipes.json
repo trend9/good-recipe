@@ -1,5 +1,46 @@
 [
   {
+    "id": "recipe_1797481112",
+    "category": "side",
+    "category_ja": "サイド",
+    "title_ja": "炙りチャーシュー × 濃厚焦がしにんにく醤油：悪魔の旨味爆弾！",
+    "title_en": "Spicy Charsiu & Spicy Garlic Glaze: A Devilish Flavor Explosion!",
+    "description_ja": "定番の炙りチャーシューに、濃厚焦がしにんにく醤油を合わせた、悪魔的な旨味爆発！一口食べれば、虜になるでしょう。",
+    "description_en": "Experience the devilishly delicious flavor of spicy charsiu and spicy garlic glaze! A taste explosion you won't be able to resist.",
+    "occasion_ja": "パーティーやBBQにぴったり！",
+    "occasion_en": "Perfect for parties and BBQs!",
+    "ingredients": [
+      {
+        "name": "炙りチャーシュー",
+        "amount": "100g"
+      },
+      {
+        "name": "濃厚焦がしにんにく醤油",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "マヨネーズ",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "お好みで",
+        "amount": "適量"
+      }
+    ],
+    "steps": [
+      "1. 炙りチャーシューを、お好みでマヨネーズと混ぜて、一口大に切る。",
+      "2. 濃厚焦がしにんにく醤油を混ぜる。",
+      "3. 炙りチャーシューを、濃厚焦がしにんにく醤油で包む。",
+      "4. お好みで、ネギや、お好みで、ソースをトッピング。"
+    ],
+    "prompt": "Close-up image of the charsiu with spicy garlic glaze, showcasing the sizzling charsiu and vibrant sauce.",
+    "filename": "recipe_1797481112.jpg",
+    "date": "2026-12-17 04:19:38",
+    "timestamp": 1797481112,
+    "likes": 0,
+    "views": 433
+  },
+  {
     "id": "recipe_1797464664",
     "category": "メイン",
     "category_ja": "メイン料理",
