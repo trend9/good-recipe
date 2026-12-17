@@ -1,5 +1,54 @@
 [
   {
+    "id": "recipe_1797543873",
+    "category": "side",
+    "category_ja": "サイド",
+    "title_ja": "サクサクポテトチーズクリームソースの悪魔的魔法！",
+    "title_en": "Sizzling Potato Cheese Cream Sauce - A Magical Fusion!",
+    "description_ja": "サクサクポテトとクリーミーチーズソースの組み合わせで、悪魔的な美味しさを実現！まるで魔法の呪文が解き放たれたような、超絶美味しさのレシピ。",
+    "description_en": "A magical fusion of crispy potato and creamy cheese sauce! A recipe that delivers an otherworldly, devilishly delicious experience.",
+    "occasion_ja": "パーティーや夜食にぴったり！",
+    "occasion_en": "Perfect for parties and after-dinner snacks!",
+    "ingredients": [
+      {
+        "name": "じゃがいも",
+        "amount": "3個"
+      },
+      {
+        "name": "小麦粉",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "牛乳",
+        "amount": "100ml"
+      },
+      {
+        "name": "クリームチーズ",
+        "amount": "150g"
+      },
+      {
+        "name": "塩",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "コショウ",
+        "amount": "小さじ1/2"
+      }
+    ],
+    "steps": [
+      "じゃがいもを厚さ1cm程度の四角くカットし、塩を振る。",
+      "小麦粉、牛乳、クリームチーズ、塩、コショウを混ぜ合わせ、なめらかになるまでよく混ぜる。",
+      "フライパンに油をひき、じゃがいもを並べて両面を焼き色付与する。",
+      "クリームチーズソースを加え、蓋をして弱火で1分加熱する。チーズが溶けたら、火を止める。"
+    ],
+    "prompt": "Close-up shot of a sizzling potato cheese sauce with a golden brown surface and a creamy texture, with steam billowing from the top. Dramatic lighting, anime style.",
+    "filename": "recipe_1797543873.jpg",
+    "date": "2026-12-17 21:46:19",
+    "timestamp": 1797543873,
+    "likes": 0,
+    "views": 155
+  },
+  {
     "id": "recipe_1797528782",
     "category": "pasta",
     "category_ja": "パスタ",
