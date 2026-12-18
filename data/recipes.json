@@ -1,5 +1,42 @@
 [
   {
+    "id": "recipe_1797635948",
+    "category": "side",
+    "category_ja": "サイドディッシュ",
+    "title_ja": "極厚カツ × 特製ハニーマスタード：悪魔の甘辛炸裂！",
+    "title_en": "Extraordinary Sweet and Spicy:  The Devil's Glazed Fried Chicken",
+    "description_ja": "極厚カツを、甘辛な特製ハニーマスタードで、まるで悪魔が作った様な、超美味しさの炸裂料理に仕上げます！",
+    "description_en": "Prepare a heavenly fried chicken with a devilishly sweet and spicy glaze. A real treat! ",
+    "occasion_ja": "パーティーや、特別な日にぴったり！",
+    "occasion_en": "Perfect for parties or special occasions!",
+    "ingredients": [
+      {
+        "name": "極厚カツ",
+        "amount": "1個"
+      },
+      {
+        "name": "特製ハニーマスタード",
+        "amount": "大さじ3"
+      },
+      {
+        "name": "お好みで",
+        "amount": "適量"
+      }
+    ],
+    "steps": [
+      "極厚カツを、特製ハニーマスタードを塗って両面を1分程度焼きましょう。",
+      "特製ハニーマスタードに、お好みで、蜂蜜やレモン汁を加えて、味を調えましょう。",
+      "焼き上げた極厚カツを、お好みで、お好みのソースや、野菜を添えましょう。",
+      "焼き加減や、ソースの量を調整して、悪魔の甘辛の炸裂を楽しんでください。"
+    ],
+    "prompt": "Close-up photo of a devilishly delicious, crispy fried chicken, with the honey mustard glaze glistening. ",
+    "filename": "recipe_1797635948.jpg",
+    "date": "2026-12-18 23:21:01",
+    "timestamp": 1797635948,
+    "likes": 0,
+    "views": 236
+  },
+  {
     "id": "recipe_1797622111",
     "category": "dessert",
     "category_ja": "デザート",
