@@ -1,5 +1,51 @@
 [
   {
+    "id": "recipe_1797579635",
+    "category": "side",
+    "category_ja": "サイド",
+    "title_ja": "悪魔的マヨ唐揚げサクサク丼！",
+    "title_en": "Devil's Mayonnaise Chicken Fried Rice Bowl!",
+    "description_ja": "サクサク唐揚げの旨味とハニーマヨネーズの甘みが、ご飯と絡み合う、悪魔的な美味しさ！",
+    "description_en": "Devilishly delicious! Crispy fried chicken with honey mayo, paired with rice for a flavorful, unique twist.",
+    "occasion_ja": "パーティー、夜食、ランチ",
+    "occasion_en": "Party, Snack, Lunch",
+    "ingredients": [
+      {
+        "name": "唐揚げ",
+        "amount": "100g"
+      },
+      {
+        "name": "ハニーマヨネーズ",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "ご飯",
+        "amount": "200g"
+      },
+      {
+        "name": "ネギ",
+        "amount": "適量"
+      },
+      {
+        "name": "卵",
+        "amount": "1個"
+      }
+    ],
+    "steps": [
+      "唐揚げを一口大にカットし、ハニーマヨネーズで味付けする。",
+      "ご飯にネギを混ぜる。",
+      "フライパンで唐揚げを炒める。",
+      "卵を溶き、ご飯と唐揚げを混ぜ合わせる。",
+      "ご飯と唐揚げを盛り、お好みでハニーマヨネーズを添える。"
+    ],
+    "prompt": "Close-up shot of a Devil's Mayonnaise Chicken Fried Rice Bowl. A golden-brown, crispy fried chicken with a honey-mayo glaze is piled high on a bed of fluffy white rice. Fresh green onion is sprinkled on top, and a raw egg is perched on the side. The background is rustic, with a wooden table and natural light.",
+    "filename": "recipe_1797579635.jpg",
+    "date": "2026-12-18 07:41:53",
+    "timestamp": 1797579635,
+    "likes": 0,
+    "views": 216
+  },
+  {
     "id": "recipe_1797556259",
     "category": "グラタン",
     "category_ja": "グラタン",
