@@ -1,5 +1,54 @@
 [
   {
+    "id": "recipe_1797556259",
+    "category": "グラタン",
+    "category_ja": "グラタン",
+    "title_ja": "悪魔的アボカド＆ハチミツグラタン：甘酸っぱさとクリーミーなハーモニー",
+    "title_en": "A Devilishly Delicious Avocado & Honey Cream Cheese Gratin: A Symphony of Sweet & Sour",
+    "description_ja": "濃厚なクリーミーなアボカドと甘酸っぱいハチミツが融合！チーズグラタンの悪魔的な美味しさに、あなたも魅了されるでしょう。",
+    "description_en": "Creamy avocado and sweet honey fusion for a devilishly delicious gratin! This cheesy treat will rock your world.",
+    "occasion_ja": "特別な夜に。特別な人への贈り物に。",
+    "occasion_en": "Special occasion. Gift for someone special.",
+    "ingredients": [
+      {
+        "name": "アボカド",
+        "amount": "1個"
+      },
+      {
+        "name": "ハチミツ",
+        "amount": "大さじ3"
+      },
+      {
+        "name": "クリームチーズ",
+        "amount": "100g"
+      },
+      {
+        "name": "グラタンソース",
+        "amount": "適量"
+      },
+      {
+        "name": "塩",
+        "amount": "少々"
+      },
+      {
+        "name": "ブラックペッパー",
+        "amount": "少々"
+      }
+    ],
+    "steps": [
+      "1.アボカドは食べやすい大きさにカットし、ハチミツと塩で味付け。",
+      "2.アボカドをグラタン皿に敷き詰め、クリームチーズを乗せて、グラタンソースをかけ、ブラックペッパーを振りかける。",
+      "3.オーブンを180度に予熱し、30分程度焼く。",
+      "4.焼き上がったグラタンを盛り付けて、ハチミツを添え、お召し上がりください。"
+    ],
+    "prompt": "Close-up of a creamy avocado and honey cream cheese gratin with a drizzle of honey, baked to perfection. Garnished with a sprig of thyme, art style.",
+    "filename": "recipe_1797556259.jpg",
+    "date": "2026-12-18 01:12:46",
+    "timestamp": 1797556259,
+    "likes": 0,
+    "views": 178
+  },
+  {
     "id": "recipe_1797543873",
     "category": "side",
     "category_ja": "サイド",
