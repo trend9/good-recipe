@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1797622111",
+    "category": "dessert",
+    "category_ja": "デザート",
+    "title_ja": "焼き芋 × とろけるバターカラメル：悪魔的な甘辛のハーモニー",
+    "title_en": "Baked Sweet Potato x Melt-in-your-mouth Butter Caramel: Devilishly Sweet & Savory Harmony",
+    "description_ja": "焼き芋の甘さと、とろけるバターの美味しさを、悪魔的甘辛のハーモニーで表現した、まるで魔法の料理。一口食べたら、心が踊り出すかも！",
+    "description_en": "A devilishly delicious dish that combines the sweetness of baked sweet potatoes with the melt-in-your-mouth richness of butter caramel, creating a harmonious symphony of flavor. Prepare for an explosive taste experience!",
+    "occasion_ja": "パーティーや、特別な日のデザートに最適！",
+    "occasion_en": "A perfect dessert for parties or special occasions!",
+    "ingredients": [
+      {
+        "name": "焼き芋",
+        "amount": "1個"
+      },
+      {
+        "name": "バター",
+        "amount": "10g"
+      },
+      {
+        "name": "砂糖",
+        "amount": "20g"
+      },
+      {
+        "name": "水",
+        "amount": "10ml"
+      },
+      {
+        "name": "塩",
+        "amount": "小さじ1/2"
+      }
+    ],
+    "steps": [
+      "焼き芋に塩を振り、180度で10分焼きます。",
+      "バターと砂糖を混ぜ、水を加えて溶かし、弱火で煮詰めます。",
+      "焼き芋を皿に盛り付け、バターカラメルソースをかける。",
+      "お好みで生クリームを添えて完成。 "
+    ],
+    "prompt": "A close-up shot of a beautifully plated baked sweet potato with melting butter caramel sauce drizzled on top. The sweet potato is slightly charred and the caramel is glistening.",
+    "filename": "recipe_1797622111.jpg",
+    "date": "2026-12-18 19:30:26",
+    "timestamp": 1797622111,
+    "likes": 0,
+    "views": 287
+  },
+  {
     "id": "recipe_1797604728",
     "category": "dessert",
     "category_ja": "デザート",
