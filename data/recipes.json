@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1797604728",
+    "category": "dessert",
+    "category_ja": "デザート",
+    "title_ja": " 完熟トマトとモッツァレラチーズの悪魔的チーズ焼き",
+    "title_en": "Devilishly Delicious Baked Tomato & Mozzarella with a Cheesy Twist",
+    "description_ja": "甘酸っぱさとクリーミーなハーモニーを、チーズの香ばしさで引き立てる、悪魔的チーズ焼きレシピ！ 完熟トマトとモッツァレラチーズの組み合わせは、意外な美味しさに満ちています。",
+    "description_en": "A devilishly delicious baked tomato and mozzarella cheese recipe! Experience the sweet, sour, and creamy flavors in a unique way with the unexpected pairing of ripe tomatoes and fresh mozzarella. This cheesy baked delight is a must-try!",
+    "occasion_ja": "特別な夜に、特別なデザートを探しているあなたへ。",
+    "occasion_en": "A special occasion dessert for those looking for something unique. ",
+    "ingredients": [
+      {
+        "name": "完熟トマト",
+        "amount": "1個"
+      },
+      {
+        "name": "モッツァレラチーズ",
+        "amount": "100g"
+      },
+      {
+        "name": "塩",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "コショウ",
+        "amount": "少々"
+      },
+      {
+        "name": "バター",
+        "amount": "大さじ2"
+      }
+    ],
+    "steps": [
+      "1. 完熟トマトは食べやすい大きさにカットします。",
+      "2. ボウルにカットしたトマトとモッツァレラチーズ、塩、コショウを入れ、バターで混ぜ合わせます。",
+      "3. フライパンにバターを熱し、トマトチーズのミックスを焼く。",
+      "4. 焼き色が付いたら、お好みでハーブやスパイスを加えて、火を止めてください。"
+    ],
+    "prompt": "An artistic photo of a cheese baked tomato and mozzarella dish, with a focus on the creamy tomato, mozzarella cheese, and browning on the side.  Use a warm color palette and include a subtle smoke effect in the background.",
+    "filename": "recipe_1797604728.jpg",
+    "date": "2026-12-18 14:40:38",
+    "timestamp": 1797604728,
+    "likes": 0,
+    "views": 249
+  },
+  {
     "id": "recipe_1797579635",
     "category": "side",
     "category_ja": "サイド",
