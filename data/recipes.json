@@ -1,5 +1,58 @@
 [
   {
+    "id": "recipe_1797708663",
+    "category": "丼もの",
+    "category_ja": "丼もの",
+    "title_ja": "とろける卵で激辛！麻婆豆腐丼 (悪魔的美味しさのアレンジレシピ) ",
+    "title_en": "Spicy and Creamy Egg Drop: Devilish Mapo Tofu Bowl",
+    "description_ja": "とろける卵と激辛麻婆豆腐のハーモニー！、意外性のある組み合わせが、悪魔的に美味しい！",
+    "description_en": "Spicy and creamy egg bowl. A surprising combo! This devilishly good bowl will take your tastebuds on a wild ride!",
+    "occasion_ja": "辛いものが好きなら、ぜひ試してね！",
+    "occasion_en": "For those who love spicy food! Give it a try!",
+    "ingredients": [
+      {
+        "name": "鶏ひき肉",
+        "amount": "150g"
+      },
+      {
+        "name": "激辛麻婆豆腐",
+        "amount": "1個"
+      },
+      {
+        "name": "卵",
+        "amount": "2個"
+      },
+      {
+        "name": "ごま油",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "醤油",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "砂糖",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "水",
+        "amount": "100ml"
+      }
+    ],
+    "steps": [
+      "鶏ひき肉に醤油、砂糖、ごま油を加えてよく混ぜる。",
+      "激辛麻婆豆腐と鶏ひき肉を混ぜ合わせる。",
+      "卵を割りほぐして、鶏ひき肉と激辛麻婆豆腐に加える。",
+      "ご飯の上に盛り付け、お好みでネギや唐辛子などを添えて完成。"
+    ],
+    "prompt": "A close-up photo of a bowl of spicy and creamy egg drop bowl with shredded chicken and chili peppers, topped with a soft boiled egg and a sprig of green onion.",
+    "filename": "recipe_1797708663.jpg",
+    "date": "2026-12-19 19:32:46",
+    "timestamp": 1797708663,
+    "likes": 0,
+    "views": 402
+  },
+  {
     "id": "recipe_1797693632",
     "category": "メインディッシュ",
     "category_ja": "メイン",
