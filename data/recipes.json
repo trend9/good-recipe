@@ -1,5 +1,54 @@
 [
   {
+    "id": "recipe_1797673855",
+    "category": "side",
+    "category_ja": "サイド",
+    "title_ja": "悪魔的焼き芋＆バターマッシュルームの甘辛パウダーソース！",
+    "title_en": "Devilishly Sweet and Spicy Baked Potato with Mushroom Powder Sauce!",
+    "description_ja": "焼き芋の甘辛な美味しさを、濃厚なバターマッシュルームのソースで更に引き立てて！濃厚でクリーミーな味わいが、悪魔的な美味しさに！",
+    "description_en": "Take your baked potato to the next level with this devilishly sweet and spicy baked potato with mushroom powder sauce! A creamy and decadent flavor explosion awaits!",
+    "occasion_ja": "パーティーやディナーにぴったり！",
+    "occasion_en": "Perfect for parties and dinners!",
+    "ingredients": [
+      {
+        "name": "焼き芋",
+        "amount": "1個"
+      },
+      {
+        "name": "バター",
+        "amount": "10g"
+      },
+      {
+        "name": "マッシュルーム",
+        "amount": "200g"
+      },
+      {
+        "name": "パプリカ",
+        "amount": "1/2個"
+      },
+      {
+        "name": "黒胡椒",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "砂糖",
+        "amount": "大さじ1"
+      }
+    ],
+    "steps": [
+      "焼き芋を、100℃で15分焼きます。",
+      "バターとマッシュルームを炒めます。",
+      "パプリカと黒胡椒、砂糖を加えて、炒め合わせます。",
+      "焼き芋にソースを塗ります。"
+    ],
+    "prompt": "A close-up shot of a baked potato with a mushroom sauce topping, glowing with a rich, savory and slightly sweet ambiance",
+    "filename": "recipe_1797673855.jpg",
+    "date": "2026-12-19 09:52:14",
+    "timestamp": 1797673855,
+    "likes": 0,
+    "views": 265
+  },
+  {
     "id": "recipe_1797651203",
     "category": "dessert",
     "category_ja": "デザート",
