@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1797651203",
+    "category": "dessert",
+    "category_ja": "デザート",
+    "title_ja": "黒蜜きな粉アイス！悪魔的甘辛爆発！",
+    "title_en": "Black Honey Kinako Ice! The Devilish Sweet and Spicy Explosion!",
+    "description_ja": "黒蜜ときな粉の組み合わせが、今までに見たことのない、悪魔的な美味しさに昇華！もちもちアイスに、濃厚な黒蜜と、ほろほろとしたきな粉のハーモニーが、口いっぱいに広がる一皿。きっと、SNSで話題に！",
+    "description_en": "A devilishly sweet and spicy treat! This unique combination of black honey and kinako creates an explosion of flavor that’s sure to have everyone talking on social media! The melting ice, topped with a rich black honey drizzle and a sprinkle of kinako for a nutty crunch, promises a culinary experience like no other.",
+    "occasion_ja": "特別な日や、特別な夜に、特別なあなたに！",
+    "occasion_en": "For a special occasion, or to treat yourself to something extraordinary! ",
+    "ingredients": [
+      {
+        "name": "もちもちアイス",
+        "amount": "適量"
+      },
+      {
+        "name": "黒蜜",
+        "amount": "適量"
+      },
+      {
+        "name": "きな粉",
+        "amount": "適量"
+      },
+      {
+        "name": "溶かしバター",
+        "amount": "適量"
+      },
+      {
+        "name": "生クリーム",
+        "amount": "適量"
+      }
+    ],
+    "steps": [
+      "もちもちアイスを、溶かしバターでコーティングします。",
+      "黒蜜を、溶かしバターで混ぜます。",
+      "黒蜜ときな粉を混ぜて、アイスを覆います。",
+      "生クリームを、アイスの上に乗せます。"
+    ],
+    "prompt": "Close-up shot of a beautiful ice cream with a creamy and fluffy white whipped cream, drizzled with black honey and sprinkled with kinako. The ice cream is melting slightly on the surface, and a slight orange glow is coming from the black honey.",
+    "filename": "recipe_1797651203.jpg",
+    "date": "2026-12-19 03:34:38",
+    "timestamp": 1797651203,
+    "likes": 0,
+    "views": 265
+  },
+  {
     "id": "recipe_1797635948",
     "category": "side",
     "category_ja": "サイドディッシュ",
