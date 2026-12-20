@@ -1,5 +1,54 @@
 [
   {
+    "id": "recipe_1797804395",
+    "category": "dessert",
+    "category_ja": "デザート",
+    "title_ja": "悪魔的クリーミーアボカドと黒胡椒 海老グラタン",
+    "title_en": "Devilishly Creamy Avocado & Black Pepper Clam Gratin",
+    "description_ja": "黒胡椒を効かせたクリーミーアボカドと、旨味たっぷり的海老が、最高のハーモニーを奏でる悪魔的グラタン！",
+    "description_en": "Devilishly creamy avocado and black pepper clam gratin with a symphony of flavor! ",
+    "occasion_ja": "特別な日にぴったり！",
+    "occasion_en": "Perfect for a special occasion!",
+    "ingredients": [
+      {
+        "name": "海老",
+        "amount": "300g"
+      },
+      {
+        "name": "クリーミーアボカド",
+        "amount": "200g"
+      },
+      {
+        "name": "黒胡椒",
+        "amount": "適量"
+      },
+      {
+        "name": "牛乳",
+        "amount": "200ml"
+      },
+      {
+        "name": "塩",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "こしょう",
+        "amount": "少々"
+      }
+    ],
+    "steps": [
+      "1. 海老を1cm角に切る。",
+      "2. クリーミーアボカドと牛乳、塩、こしょうを入れて、ボウルに混ぜる。",
+      "3. Clam gratinを焼く。",
+      "4. 黒胡椒を振って、完成。"
+    ],
+    "prompt": "A close-up shot of a creamy avocado and black pepper clam gratin with clams, in a rustic ceramic dish, with a smoky atmosphere, and a dark background.",
+    "filename": "recipe_1797804395.jpg",
+    "date": "2026-12-20 22:07:42",
+    "timestamp": 1797804395,
+    "likes": 0,
+    "views": 152
+  },
+  {
     "id": "recipe_1797790524",
     "category": "side",
     "category_ja": "サイドディッシュ",
