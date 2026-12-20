@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1797775350",
+    "category": "炒め物",
+    "category_ja": "炒め物",
+    "title_ja": "ローストビーフ × オニオンソースの「甘辛スパイス」風炒め物",
+    "title_en": "Roasted Beef with Onion Sauce - Spicy Spiced Stir-Fry",
+    "description_ja": "悪魔的美味しさの新たな章へ！ローストビーフと特製オニオンソースが融合した、スパイシーな炒め物。一口食べれば、想像を超える甘辛スパイスの味覚が楽しめます。",
+    "description_en": "Embark on a new era of devilishly delicious flavor with this stir-fry featuring roasted beef and a unique onion sauce. The spicy blend of flavors will leave you craving more.",
+    "occasion_ja": "特別なディナーにぴったり",
+    "occasion_en": "Perfect for a special dinner",
+    "ingredients": [
+      {
+        "name": "ローストビーフ",
+        "amount": "100g"
+      },
+      {
+        "name": "特製オニオンソース",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "唐辛子",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "生姜",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "スパイス(例: マヨネーズ、クミン、パプリカパウダー、コリアンダーなど)",
+        "amount": "適量"
+      }
+    ],
+    "steps": [
+      "1. ローストビーフを1cm幅に切り、薄く成形する。",
+      "2. オニオンソースと唐辛子、生姜を加え、混ぜる。",
+      "3. フライパンに油を熱し、ローストビーフを炒め、両面を焼き色がつくまで焼く。",
+      "4. 仕上げにスパイスを加えて炒め、完成。"
+    ],
+    "prompt": "Close-up shot of a plate with stir-fried beef and onion sauce with spices. Vibrant colors and a sizzling texture are prominent.",
+    "filename": "recipe_1797775350.jpg",
+    "date": "2026-12-20 14:03:52",
+    "timestamp": 1797775350,
+    "likes": 0,
+    "views": 399
+  },
+  {
     "id": "recipe_1797751867",
     "category": "side",
     "category_ja": "サイド",
