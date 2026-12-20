@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1797730809",
+    "category": "side",
+    "category_ja": "サイドディッシュ",
+    "title_ja": "悪魔的マヨ唐揚げサクサク丼！",
+    "title_en": "Devilishly Delicious Mayonnaise Fried Chicken Salad Bowls",
+    "description_ja": "サクサクの唐揚げと、ハニーマヨネーズのまろやか味が、ご飯に合う悪魔的美味しさの丼！ 意外な組み合わせが、食欲をそそる一品を完成に！",
+    "description_en": "Devilishly delicious mayonnaise fried chicken salad bowls with unexpected flavor combinations! A satisfying bowl that will surely make you crave more.",
+    "occasion_ja": "パーティーや、夜食にぴったり！",
+    "occasion_en": "Perfect for parties and a light dinner! ",
+    "ingredients": [
+      {
+        "name": "唐揚げ",
+        "amount": "適量"
+      },
+      {
+        "name": "ハニーマヨネーズ",
+        "amount": "適量"
+      },
+      {
+        "name": "ご飯",
+        "amount": "適量"
+      },
+      {
+        "name": "レタス",
+        "amount": "適量"
+      },
+      {
+        "name": "トマト",
+        "amount": "適量"
+      }
+    ],
+    "steps": [
+      "唐揚げを揚げる",
+      "ハニーマヨネーズと唐揚げを混ぜる",
+      "ご飯に唐揚げとハニーマヨネーズのタレを混ぜる",
+      "レタスとトマトを加えて完成"
+    ],
+    "prompt": "A bowl of fried chicken salad, with a beautiful sunny yellow color, showing the perfect balance of fluffy chicken, crispy lettuce, sweet tomatoes, and the delicious honey mayonnaise, all atop a fluffy bed of white rice. There's a hint of sunset in the background",
+    "filename": "recipe_1797730809.jpg",
+    "date": "2026-12-20 01:41:25",
+    "timestamp": 1797730809,
+    "likes": 0,
+    "views": 346
+  },
+  {
     "id": "recipe_1797708663",
     "category": "丼もの",
     "category_ja": "丼もの",
