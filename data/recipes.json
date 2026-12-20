@@ -1,5 +1,54 @@
 [
   {
+    "id": "recipe_1797751867",
+    "category": "side",
+    "category_ja": "サイド",
+    "title_ja": "悪魔的エビとガーリックバターピラフ",
+    "title_en": "Devilishly Delicious Shrimp and Garlic Butter Rice",
+    "description_ja": "ぷりぷり海老と、濃厚なガーリックバターが、贅沢なピラフに！悪魔的美味しさの新たな発見！",
+    "description_en": "A luxurious rice dish filled with plump shrimp and rich garlic butter. An unexpected devilishly delicious twist! ",
+    "occasion_ja": "パーティーや特別な日にもぴったり",
+    "occasion_en": "Perfect for parties or special occasions",
+    "ingredients": [
+      {
+        "name": "海老",
+        "amount": "100g"
+      },
+      {
+        "name": "バター",
+        "amount": "50g"
+      },
+      {
+        "name": "ガーリック",
+        "amount": "5個"
+      },
+      {
+        "name": "ご飯",
+        "amount": "200g"
+      },
+      {
+        "name": "塩",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "胡椒",
+        "amount": "少々"
+      }
+    ],
+    "steps": [
+      "1.  海老は一口大に切ります。",
+      "2.  バターとガーリックを混ぜ合わせ、熱したフライパンで弱火で加熱します。",
+      "3.  ご飯と塩、胡椒を加えて混ぜ合わせます。",
+      "4.  海老を加え、全体を混ぜながら加熱します。"
+    ],
+    "prompt": "A close-up shot of a sizzling shrimp and garlic butter rice dish, with a dramatic and appetizing glow. The camera focuses on the shrimp, the rich garlic butter sauce and the perfectly cooked rice. ",
+    "filename": "recipe_1797751867.jpg",
+    "date": "2026-12-20 07:32:24",
+    "timestamp": 1797751867,
+    "likes": 0,
+    "views": 397
+  },
+  {
     "id": "recipe_1797730809",
     "category": "side",
     "category_ja": "サイドディッシュ",
