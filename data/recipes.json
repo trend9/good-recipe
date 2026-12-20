@@ -1,5 +1,54 @@
 [
   {
+    "id": "recipe_1797790524",
+    "category": "side",
+    "category_ja": "サイドディッシュ",
+    "title_ja": "悪魔的アボカドクリームチーズグラタン",
+    "title_en": "Devilishly Creamy Avocado & Cheese Gratin",
+    "description_ja": "とろけるクリーミーなアボカドとチーズのハーモニーが、海藻の旨味を絡めるグラタン。 意外性と美味しさを同時に味わえる、悪魔的レシピ。",
+    "description_en": "A creamy and savory avocado & cheese gratin with a hint of seaweed for an addictive twist. This devilishly delicious recipe will surprise your taste buds with its unexpected flavor fusion.",
+    "occasion_ja": "パーティーや特別な日にもぴったり",
+    "occasion_en": "Perfect for parties or special occasions.",
+    "ingredients": [
+      {
+        "name": "アボカド",
+        "amount": "1個"
+      },
+      {
+        "name": "チーズ",
+        "amount": "100g"
+      },
+      {
+        "name": "クリームチーズ",
+        "amount": "100g"
+      },
+      {
+        "name": "海藻",
+        "amount": "適量"
+      },
+      {
+        "name": "塩",
+        "amount": "少々"
+      },
+      {
+        "name": "胡椒",
+        "amount": "少々"
+      }
+    ],
+    "steps": [
+      "1. アボカドは皮をむき、石づきを取り、大きめに切る。",
+      "2. チーズ、クリームチーズ、塩、胡椒を混ぜ合わせ、アボカドの穴に詰める。",
+      "3. 海藻を混ぜ、全体を混ぜる。",
+      "4. 180℃のオーブンで15分ほど焼けば完成。"
+    ],
+    "prompt": "A close-up shot of a creamy and cheesy avocado and cheese gratin with a side of seaweed. A vibrant and delicious-looking dish with an intriguing contrast of textures.",
+    "filename": "recipe_1797790524.jpg",
+    "date": "2026-12-20 18:16:52",
+    "timestamp": 1797790524,
+    "likes": 0,
+    "views": 408
+  },
+  {
     "id": "recipe_1797775350",
     "category": "炒め物",
     "category_ja": "炒め物",
