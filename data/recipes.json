@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1797841132",
+    "category": "pasta",
+    "category_ja": "パスタ",
+    "title_ja": "明太子 × レモンクリーム生パスタ：悪魔的レモン風！",
+    "title_en": "Spicy Crab & Lemon Cream Pasta: Devilishly Delicious Lemon Twist!",
+    "description_ja": "明太子の辛さとレモンの爽やかさを、生パスタで表現！意外な組み合わせが、まるで悪魔の舌を tantalizing 魅了します！",
+    "description_en": "Experience the devilishly delicious combination of spicy crab and lemon cream in this unique pasta dish! An unexpected twist, sure to tantalize your taste buds! ",
+    "occasion_ja": "パーティや特別な日におすすめ！",
+    "occasion_en": "Perfect for parties or special occasions!",
+    "ingredients": [
+      {
+        "name": "明太子",
+        "amount": "200g"
+      },
+      {
+        "name": "生パスタ",
+        "amount": "150g"
+      },
+      {
+        "name": "レモン",
+        "amount": "1個"
+      },
+      {
+        "name": "バター",
+        "amount": "20g"
+      },
+      {
+        "name": "チーズ",
+        "amount": "大さじ2"
+      }
+    ],
+    "steps": [
+      "1. 明太子をボウルに入れ、軽く混ぜる。",
+      "2. 生パスタを茹でる。",
+      "3. 茹で上がったパスタと、レモン汁を混ぜる。",
+      "4. 最後に、チーズとバターを加えて混ぜる。"
+    ],
+    "prompt": "Close-up photo of a plate of devilishly delicious lemon cream pasta with crab and a sprinkle of grated cheese. Shot in an artsy, slightly messy style to emphasize the unique texture and flavor of the dish",
+    "filename": "recipe_1797841132.jpg",
+    "date": "2026-12-21 08:20:34",
+    "timestamp": 1797841132,
+    "likes": 0,
+    "views": 385
+  },
+  {
     "id": "recipe_1797817750",
     "category": "side",
     "category_ja": "サイド",
