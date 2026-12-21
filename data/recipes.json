@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1797817750",
+    "category": "side",
+    "category_ja": "サイド",
+    "title_ja": "とろけるチーズ × タッカルビチキン：悪魔的甘辛爆風！",
+    "title_en": "Melting Cheese x Tteokbokki Chicken: Devilish Spicy Explosion!",
+    "description_ja": "とろけるチーズとタッカルビチキンを組み合わせた、意外性と悪魔的な美味しさの衝撃料理！甘辛スパイスで激辛ながらも、チーズの濃厚な味わいが楽しめる一品。",
+    "description_en": "A fusion of melted cheese and Tteokbokki chicken, this dish delivers a wild spicy explosion with a creamy cheese finish!  The sweet and spicy sauce and melted cheese create a delicious balance.",
+    "occasion_ja": "パーティーや、お酒のおつまみにもぴったり！",
+    "occasion_en": "Perfect as an appetizer or snack for parties and gatherings!",
+    "ingredients": [
+      {
+        "name": "タッカルビチキン",
+        "amount": "1人分"
+      },
+      {
+        "name": "とろけるチーズ",
+        "amount": "100g"
+      },
+      {
+        "name": "甘辛スパイス",
+        "amount": "適量"
+      },
+      {
+        "name": "醤油",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "砂糖",
+        "amount": "大さじ1"
+      }
+    ],
+    "steps": [
+      "1. タッカルビチキンは、甘辛スパイスを加えて炒め、火を通します。",
+      "2. 溶かしたチーズを混ぜ込み、全体に均等に spread し、火を通します。",
+      "3. 醤油と砂糖を加え、全体をよく絡め、味を調えます。",
+      "4. お皿に盛り付け、完成!"
+    ],
+    "prompt": "Close-up shot of the tteokbokki chicken with melted cheese, spicy sauce, and cheesy goodness. (English description)",
+    "filename": "recipe_1797817750.jpg",
+    "date": "2026-12-21 01:51:55",
+    "timestamp": 1797817750,
+    "likes": 0,
+    "views": 362
+  },
+  {
     "id": "recipe_1797804395",
     "category": "dessert",
     "category_ja": "デザート",
