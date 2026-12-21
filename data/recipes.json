@@ -1,5 +1,54 @@
 [
   {
+    "id": "recipe_1797878004",
+    "category": "丼もの",
+    "category_ja": "丼もの",
+    "title_ja": "悪魔的マヨ唐揚げサクサク丼！",
+    "title_en": "Devilish Mayonnaise Chicken Yakisoba Bowl!",
+    "description_ja": "悪魔的な美味しさに満ちたサクサク唐揚げ丼！ハニーマヨネーズの甘さと、サクサクした唐揚げの食感を堪能できる、一皿で楽しむ悪魔的料理！",
+    "description_en": "Devilish mayonnaise chicken yakisoba bowl! Experience the ultimate blend of sweet and savory with crispy fried chicken yakisoba bowl, a devilishly delicious dish you'll want to savor all at once! ",
+    "occasion_ja": "パーティーや、週末の昼ご飯にぴったり！",
+    "occasion_en": "Perfect for parties or as a weekend lunch!",
+    "ingredients": [
+      {
+        "name": "鶏肉",
+        "amount": "200g"
+      },
+      {
+        "name": "ハニーマヨネーズ",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "卵",
+        "amount": "1個"
+      },
+      {
+        "name": "小麦粉",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "水",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "サクサク唐揚げ用",
+        "amount": "適量"
+      }
+    ],
+    "steps": [
+      "鶏肉を一口大にカット。",
+      "鶏肉にハニーマヨネーズを混ぜる。",
+      "小麦粉と卵を混ぜる。",
+      "鶏肉と小麦粉と卵の生地を、フライパンでサクサクと焼き上げる。"
+    ],
+    "prompt": "Close-up shot of a sizzling savory fried chicken yakisoba bowl. A burst of flavor with a golden brown crust, showcasing the crispy chicken yakisoba and the drizzle of honey mayo sauce.",
+    "filename": "recipe_1797878004.jpg",
+    "date": "2026-12-21 18:34:43",
+    "timestamp": 1797878004,
+    "likes": 0,
+    "views": 371
+  },
+  {
     "id": "recipe_1797841132",
     "category": "pasta",
     "category_ja": "パスタ",
