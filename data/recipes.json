@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1797927758",
+    "category": "pasta",
+    "category_ja": "パスタ",
+    "title_ja": "明太子 × レモンクリーム生パスタ：悪魔的レモン＆塩風！",
+    "title_en": "Spicy Lemon Cream Pasta: Devilish Lemon & Salt Flavor!",
+    "description_ja": "レモンの爽やかな酸味が明太子の辛さにマッチ。塩気とレモンの組み合わせが、悪魔的美味しさの新しい境界線に到達する一品。",
+    "description_en": "A devilish twist on lemon cream pasta! The acidity of lemon pairs perfectly with the spicy kick of the mayo, creating a delicious harmony. ",
+    "occasion_ja": "パーティーや、特別な夜にぴったり",
+    "occasion_en": "Perfect for parties or special occasions.",
+    "ingredients": [
+      {
+        "name": "明太子",
+        "amount": "100g"
+      },
+      {
+        "name": "生パスタ",
+        "amount": "250g"
+      },
+      {
+        "name": "レモン汁",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "バター",
+        "amount": "20g"
+      },
+      {
+        "name": "塩",
+        "amount": "少々"
+      }
+    ],
+    "steps": [
+      "1. 明太子をボウルに入れて、レモン汁と塩を加え、混ぜる。",
+      "2. 生パスタを茹でる。",
+      "3. 茹で上がったパスタと明太子のミックスを、ボウルに、バターとレモン汁を加え、混ぜる。",
+      "4. 混ぜ合わせたパスタを皿に盛り、お好みでレモン汁と塩で味を調える。 "
+    ],
+    "prompt": "A shot of the devilishly delicious lemon cream pasta, with a dramatic lighting effect to highlight the rich textures and colors.",
+    "filename": "recipe_1797927758.jpg",
+    "date": "2026-12-22 08:23:58",
+    "timestamp": 1797927758,
+    "likes": 0,
+    "views": 326
+  },
+  {
     "id": "recipe_1797878004",
     "category": "丼もの",
     "category_ja": "丼もの",
