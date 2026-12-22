@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1797976205",
+    "category": "side",
+    "category_ja": "サイド",
+    "title_ja": "炙りチャーシュー × 濃厚焦がしにんにく醤油：悪魔的甘辛チーズ爆風！",
+    "title_en": "Smoked Charsiu x Rich Garlic-Black Pepper Glaze: Devilishly Sweet & Spicy Cheese Explosion!",
+    "description_ja": "悪魔的な甘辛さとチーズの濃厚な味わいが融合！炙りチャーシューの旨味と濃厚焦がしにんにく醤油の組み合わせで、今まで味わったことのない、究極の美味しさに。",
+    "description_en": "A devilishly sweet and spicy blend of smoked charsiu and rich garlic-black pepper glaze! This recipe combines the savory richness of smoked charsiu with the deep, savory flavor of our secret garlic-black pepper glaze for a truly unique and delicious experience. ",
+    "occasion_ja": "パーティー、BBQ、お酒のつまみなど、様々なシーンで楽しめる一品です。",
+    "occasion_en": "Perfect for parties, BBQs, or as an appetizer to elevate your culinary game.",
+    "ingredients": [
+      {
+        "name": "炙りチャーシュー",
+        "amount": "適量"
+      },
+      {
+        "name": "濃厚焦がしにんにく醤油",
+        "amount": "適量"
+      },
+      {
+        "name": "クリームチーズ",
+        "amount": "適量"
+      },
+      {
+        "name": "パプリカ",
+        "amount": "適量"
+      },
+      {
+        "name": "パン",
+        "amount": "適量"
+      }
+    ],
+    "steps": [
+      "1. 炙りチャーシューを一口大に切り、濃厚焦がしにんにく醤油で味付けする。",
+      "2. パプリカを薄切りにする。",
+      "3. 熱したパンにクリームチーズを塗り、パプリカを乗せ、炙りチャーシューを乗せる。",
+      "4.  仕上げに、お好みで、お好みで、パプリカとチーズを絡ませることで、より悪魔的な味わいに仕上げる。"
+    ],
+    "prompt": "Close-up shot of a beautifully plated charsiu and cheese snack with a bright red pepper.",
+    "filename": "recipe_1797976205.jpg",
+    "date": "2026-12-22 21:51:28",
+    "timestamp": 1797976205,
+    "likes": 0,
+    "views": 354
+  },
+  {
     "id": "recipe_1797956894",
     "category": "side",
     "category_ja": "サイド",
