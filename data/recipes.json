@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1797956894",
+    "category": "side",
+    "category_ja": "サイド",
+    "title_ja": "とろけるチーズ × タッカルビチキン：悪魔的甘辛チーズ爆風！",
+    "title_en": "Tofu-cheesy-Taccalbi Chicken: An Exotic Sweet & Spicy Explosion!",
+    "description_ja": "タッカルビチキンととろけるチーズの組み合わせ、悪魔的甘辛な風味が炸裂！意外な美味しさに衝撃を与えちゃう、このレシピはまさに「悪魔的」な味わいを堪能できる一品だ。",
+    "description_en": "An exotic sweet and spicy explosion! The combination of Tactcalbi Chicken and melted cheese promises a delicious experience, and will blow your mind!",
+    "occasion_ja": "パーティーや BBQ に最適な一品",
+    "occasion_en": "Perfect for parties or barbecues!",
+    "ingredients": [
+      {
+        "name": "タッカルビチキン",
+        "amount": "適量"
+      },
+      {
+        "name": "とろけるチーズ",
+        "amount": "適量"
+      },
+      {
+        "name": "甘辛ソース",
+        "amount": "適量"
+      },
+      {
+        "name": "パプリカ",
+        "amount": "1個"
+      },
+      {
+        "name": "玉ねぎ",
+        "amount": "1個"
+      }
+    ],
+    "steps": [
+      "1. タッカルビチキンは、タッカルビチキンに甘辛ソースを塗って、15分ほどで焼きます。",
+      "2. パプリカと玉ねぎは、薄切りにして、フライパンで焼きます。",
+      "3. タッカルビチキンを、パプリカと玉ねぎで包み、とろけるチーズをまぶします。",
+      "4. トッピングは、お好みで。"
+    ],
+    "prompt": "Close-up shot of a sizzling Tactcalbi Chicken in a spicy sauce, topped with melted cheese, and surrounded by juicy peppers and onions. Glowing cheese is drizzled over the chicken.",
+    "filename": "recipe_1797956894.jpg",
+    "date": "2026-12-22 16:29:55",
+    "timestamp": 1797956894,
+    "likes": 0,
+    "views": 459
+  },
+  {
     "id": "recipe_1797927758",
     "category": "pasta",
     "category_ja": "パスタ",
