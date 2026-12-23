@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1797991034",
+    "category": "main",
+    "category_ja": "メイン料理",
+    "title_ja": "とろける半熟卵×デミグラスハンバーグの悪魔的甘辛チーズ爆風！",
+    "title_en": "Devilishly Delicious Semi-Soft Egg & Demi-Glace Meatball with Spicy Cheese Explosion!",
+    "description_ja": "とろける半熟卵と、濃厚なデミグラスハンバーグが、甘辛チーズの爆発的な味に！悪魔的甘辛チーズ爆風！を体験！",
+    "description_en": "Semi-soft egg and demi-glace meatballs fuse in a devilishly delicious explosion of spicy cheese!  ",
+    "occasion_ja": "特別な日に、大人も楽しめる悪魔的な一品",
+    "occasion_en": "Devilishly delicious for special occasions! ",
+    "ingredients": [
+      {
+        "name": "卵",
+        "amount": "2個"
+      },
+      {
+        "name": "ハンバーグ",
+        "amount": "200g"
+      },
+      {
+        "name": "デミグラスソース",
+        "amount": "適量"
+      },
+      {
+        "name": "クリームチーズ",
+        "amount": "100g"
+      },
+      {
+        "name": "パン粉",
+        "amount": "適量"
+      }
+    ],
+    "steps": [
+      "卵を半熟に茹でる。",
+      "ハンバーグをデミグラスソースで煮詰める。",
+      "ハンバーグをフライパンで焼き、チーズを溶かす。",
+      "パン粉を溶いたチーズをハンバーグに塗る。"
+    ],
+    "prompt": "Close-up shot of the half-cooked egg yolk inside the demi-glace meatballs, drizzled with melted cheese, with a sprinkle of breadcrumbs.",
+    "filename": "recipe_1797991034.jpg",
+    "date": "2026-12-23 01:58:53",
+    "timestamp": 1797991034,
+    "likes": 0,
+    "views": 245
+  },
+  {
     "id": "recipe_1797976205",
     "category": "side",
     "category_ja": "サイド",
