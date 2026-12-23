@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1798062564",
+    "category": "dessert",
+    "category_ja": "デザート",
+    "title_ja": "悪魔的なクリーミーアボカドと黒胡椒 海老グラタン：濃厚甘辛な味わいExplosive！",
+    "title_en": "Explosive Creamy Avocado and Black Pepper Salmon Gratin",
+    "description_ja": "クリーミーなアボカドと黒胡椒が、海の恵みであるホタテをさらに引き立てる、悪魔的な美味しさのグラタンレシピ！\n  このグラタンは、濃厚な甘辛さと、クリーミーなアボカドの組み合わせが、ご飯を美味しく食べるのに最適！\n  ぜひ、あなたもこの悪魔的な美味しさの世界へ飛び込んでみましょう！",
+    "description_en": "An explosive creamy avocado and black pepper salmon gratin recipe that elevates the deliciousness of the seafood. The creamy avocado and black pepper combination enhances the richness and sweetness of the salmon. This gratin is a perfect side dish to your meal, and a great option for a unique and delicious appetizer. ",
+    "occasion_ja": "特別な日に、特別な味を味わいたい時にぴったり",
+    "occasion_en": "Perfect for a special occasion, where you want to experience a unique and delicious taste.",
+    "ingredients": [
+      {
+        "name": "ホタテ",
+        "amount": "1個"
+      },
+      {
+        "name": "クリームチーズ",
+        "amount": "100g"
+      },
+      {
+        "name": "アボカド",
+        "amount": "1個"
+      },
+      {
+        "name": "黒胡椒",
+        "amount": "適量"
+      },
+      {
+        "name": "塩コショウ",
+        "amount": "少々"
+      }
+    ],
+    "steps": [
+      "1. ホタテは塩コショウで味付けをして、電子レンジで加熱する。",
+      "2. アボカドは塩コショウで味付けをして、電子レンジで加熱する。",
+      "3. 混ぜ合わせるクリームチーズとアボカドを、熱した皿に盛り付ける。",
+      "4. ホタテを皿に盛り付け、アボカドとクリームチーズの層を上に盛り付ける。"
+    ],
+    "prompt": "A close-up shot of a creamy avocado and black pepper salmon gratin with a golden-brown crust and a creamy layer inside, evoking a visually enticing and delectable dish.",
+    "filename": "recipe_1798062564.jpg",
+    "date": "2026-12-23 21:50:43",
+    "timestamp": 1798062564,
+    "likes": 0,
+    "views": 471
+  },
+  {
     "id": "recipe_1798042505",
     "category": "パスタ",
     "category_ja": "パスタ",
