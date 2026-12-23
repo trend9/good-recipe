@@ -1,5 +1,54 @@
 [
   {
+    "id": "recipe_1798042505",
+    "category": "パスタ",
+    "category_ja": "パスタ",
+    "title_ja": "明太子 × レモンクリーム生パスタ：悪魔的レモン＆塩風！",
+    "title_en": "明太子 × Lemon Cream Pasta: Devilish Lemon & Salt Flavor!",
+    "description_ja": "悪魔的なレモンの爽やかな風味が、明太子の旨味を引き立て、クリーミーなレモンクリームが絡み合う、絶妙なハーモニー。見た目も鮮やかな一品に仕上げます。",
+    "description_en": "A devilishly delicious lemon and salt flavor for this amazing pasta. A refreshing lemon tang compliments the umami of the mayo, while creamy lemon sauce adds a touch of richness.  An eye-catching dish for sure.",
+    "occasion_ja": "パーティーや特別な日にぴったり！",
+    "occasion_en": "Perfect for parties or special occasions!",
+    "ingredients": [
+      {
+        "name": "明太子",
+        "amount": "100g"
+      },
+      {
+        "name": "生パスタ",
+        "amount": "200g"
+      },
+      {
+        "name": "レモン汁",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "レモン",
+        "amount": "1個"
+      },
+      {
+        "name": "バター",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "塩",
+        "amount": "少々"
+      }
+    ],
+    "steps": [
+      "1. 明太子を細かく刻みます。",
+      "2. 生パスタを茹でます。",
+      "3.  レモン汁、レモン、バターを混ぜ合わせて、パスタを加えます。",
+      "4. 塩を少々加え、混ぜ合わせます。"
+    ],
+    "prompt": "A close-up shot of the pasta dish, with lemon juice and a lemon zest decoration on top. The sauce is a bright yellow, with a sprinkle of parmesan cheese, and a single lemon slice on the top.",
+    "filename": "recipe_1798042505.jpg",
+    "date": "2026-12-23 16:16:53",
+    "timestamp": 1798042505,
+    "likes": 0,
+    "views": 236
+  },
+  {
     "id": "recipe_1798013608",
     "category": "side",
     "category_ja": "サイドメニュー",
