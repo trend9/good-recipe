@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1798013608",
+    "category": "side",
+    "category_ja": "サイドメニュー",
+    "title_ja": "完熟トマト × モッツァレラチーズの「悪魔的甘辛」サラダ",
+    "title_en": "Devilishly Sweet & Sour Salad with Tomato & Mozzarella",
+    "description_ja": "完熟トマトの甘酸っぱさとモッツァレラの爽やかさが、悪魔的甘辛な味付けで最高のハーモニーを生み出します。まるでトマトの「悪魔の口」のような、想像をはるかに超える味わいを堪能しましょう。",
+    "description_en": "This salad will bring you devilishly sweet and sour flavors with the perfect balance of tomato's sweetness and mozzarella's tanginess, all enhanced by a devilishly delicious sauce. A new taste sensation awaits.",
+    "occasion_ja": "パーティー、ランチ、ディナーにぴったりな悪魔的サラダ",
+    "occasion_en": "Perfect for parties, lunches, or dinners - a devilishly delicious salad",
+    "ingredients": [
+      {
+        "name": "完熟トマト",
+        "amount": "1個"
+      },
+      {
+        "name": "モッツァレラチーズ",
+        "amount": "100g"
+      },
+      {
+        "name": "オリーブオイル",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "レモン汁",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "黒胡椒",
+        "amount": "少々"
+      }
+    ],
+    "steps": [
+      "1. 完熟トマトの皮を剥き、1cm角の大きさにカットする。",
+      "2. モッツァレラチーズは、小さめの角切りにする。",
+      "3. オリーブオイル、レモン汁、黒胡椒を混ぜ合わせ、サラダにかけた後、トマトとモッツァレラチーズを交互に盛り付ける。",
+      "4. 上で盛り付ける前に、塩胡椒で味を調える。"
+    ],
+    "prompt": "Close-up shot of a colorful salad with tomato, mozzarella cheese, and black pepper, in a bowl, with a focus on the visual detail.",
+    "filename": "recipe_1798013608.jpg",
+    "date": "2026-12-23 08:15:16",
+    "timestamp": 1798013608,
+    "likes": 0,
+    "views": 363
+  },
+  {
     "id": "recipe_1797991034",
     "category": "main",
     "category_ja": "メイン料理",
