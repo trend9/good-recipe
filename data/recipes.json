@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1798131662",
+    "category": "side",
+    "category_ja": "サイド dish",
+    "title_ja": "とろけるチーズ × タッカルビチキン：悪魔的甘辛チーズ爆風！",
+    "title_en": "Melting Cheese x Takatakビ Chicken: Devilishly Sweet & Spicy Cheese Explosion!",
+    "description_ja": "とろけるチーズとタッカルビチキンが、悪魔的甘辛の美味しさ爆発！まるで悪魔が食べたくなるような、見た目も食欲をそそる一品！",
+    "description_en": "Devilishly sweet & spicy! Combining melted cheese and takatakbi chicken, this dish is an explosion of flavor that's sure to entice even the most reluctant eater!",
+    "occasion_ja": "パーティーやBBQ、お酒のお供に！",
+    "occasion_en": "Perfect for parties, BBQs, and an appetizer!",
+    "ingredients": [
+      {
+        "name": "チーズ",
+        "amount": "200g"
+      },
+      {
+        "name": "タッカルビチキン",
+        "amount": "500g"
+      },
+      {
+        "name": "甘辛ソース",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "レモン汁",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "パプリカ",
+        "amount": "1/2個"
+      }
+    ],
+    "steps": [
+      "1. タッカルビチキンを、甘辛ソースとレモン汁で味付けします。",
+      "2. チーズを皿に敷き、タッカルビチキンを乗せます。",
+      "3. パプリカの薄切りを、チーズの上に乗せます。",
+      "4.  完成！"
+    ],
+    "prompt": "Close up of sizzling takatakbi chicken with melted cheese and a fresh, vibrant paprika slice on top, against a rustic wooden background. The dish should have a golden-brown hue and the cheese should be bubbling and emitting steam.",
+    "filename": "recipe_1798131662.jpg",
+    "date": "2026-12-24 17:04:59",
+    "timestamp": 1798131662,
+    "likes": 0,
+    "views": 208
+  },
+  {
     "id": "recipe_1798105595",
     "category": "dessert",
     "category_ja": "デザート",
