@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1798105595",
+    "category": "dessert",
+    "category_ja": "デザート",
+    "title_ja": "悪魔的甘辛デミグラスハンバーグ＆とろける半熟卵のチーズチーズ爆風！",
+    "title_en": "Devilishly Spicy Delicata De-Luxe! (Devilishly Delicious De-Luxe Cheese Explosion!)",
+    "description_ja": "とろける半熟卵、濃厚デミグラスソースとチーズで、まるで悪魔が作ったかのような、食欲をそそる一品！",
+    "description_en": "A devilishly delicious dish made with creamy, semi-soft egg, rich demi-glace sauce and cheese, promising an irresistible sensory experience!",
+    "occasion_ja": "特別な日に、特別な人への贈り物にぴったり",
+    "occasion_en": "Perfect for special occasions and gifting to loved ones.",
+    "ingredients": [
+      {
+        "name": "ハンバーグ",
+        "amount": "200g"
+      },
+      {
+        "name": "とろける半熟卵",
+        "amount": "2個"
+      },
+      {
+        "name": "デミグラスソース",
+        "amount": "100ml"
+      },
+      {
+        "name": "チーズ",
+        "amount": "100g"
+      },
+      {
+        "name": "パセリ",
+        "amount": "適量"
+      }
+    ],
+    "steps": [
+      "1. ハンバーグをフライパンで焼きます。",
+      "2. 半熟卵は、フライパンに弱火で焼きます。",
+      "3. デミグラスソースをハンバーグの表面に塗ります。",
+      "4. チーズをハンバーグの上に、半熟卵とデミグラスソースをトッピングして、パセリを添えて、完成！"
+    ],
+    "prompt": "A close-up shot of a beautifully plated dish featuring a succulent hamburger with a runny yolk on top, drizzled with rich demi-glace sauce and finished with a generous amount of cheese. Sprinkle of fresh parsley is used for garnish.",
+    "filename": "recipe_1798105595.jpg",
+    "date": "2026-12-24 09:47:55",
+    "timestamp": 1798105595,
+    "likes": 0,
+    "views": 157
+  },
+  {
     "id": "recipe_1798062564",
     "category": "dessert",
     "category_ja": "デザート",
