@@ -1,5 +1,51 @@
 [
   {
+    "id": "recipe_1798149246",
+    "category": "side/snack",
+    "category_ja": "サイド/スナック",
+    "title_ja": "悪魔的マヨ唐揚げサクサク丼！ (悪魔的な甘辛マヨネーズチキン丼!)",
+    "title_en": "Devilish Mayo Chicken Don (Devilish Creamy Mayo Fried Chicken Bowl!)",
+    "description_ja": "サクサクとした唐揚げに、濃厚なハニーマヨネーズが融合。甘辛な味付けが食欲をそそります。",
+    "description_en": "Crispy fried chicken with a rich, creamy, and sweet honey mayo dressing. An irresistible combination of sweet and savory flavors!",
+    "occasion_ja": "パーティーやBBQ、お弁当にも最適！",
+    "occasion_en": "Perfect for parties, BBQs, and bento boxes!",
+    "ingredients": [
+      {
+        "name": "鶏肉",
+        "amount": "200g"
+      },
+      {
+        "name": "ハニーマヨネーズ",
+        "amount": "大さじ4"
+      },
+      {
+        "name": "小麦粉",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "塩コショウ",
+        "amount": "適量"
+      },
+      {
+        "name": "卵",
+        "amount": "1個"
+      }
+    ],
+    "steps": [
+      "鶏肉を一口大に切る。",
+      "小麦粉と塩コショウで鶏肉をまぶす。",
+      "卵を溶き、ハニーマヨネーズを加えて混ぜ合わせる。",
+      "鶏肉を卵液で包み、油で揚げる。",
+      "揚げた鶏肉を丼に盛り付ける。"
+    ],
+    "prompt": "Close-up shot of a devilish mayo fried chicken don with a fried egg on top. The chicken is golden brown, and the mayo glaze is shining.  The egg is cooked to a runny yolk.  The overall dish is vibrant and appetizing.",
+    "filename": "recipe_1798149246.jpg",
+    "date": "2026-12-24 21:55:29",
+    "timestamp": 1798149246,
+    "likes": 0,
+    "views": 185
+  },
+  {
     "id": "recipe_1798131662",
     "category": "side",
     "category_ja": "サイド dish",
