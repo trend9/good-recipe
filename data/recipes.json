@@ -1,5 +1,54 @@
 [
   {
+    "id": "recipe_1798218060",
+    "category": "グラタン",
+    "category_ja": "グラタン",
+    "title_ja": "悪魔的甘辛黒胡椒 海老とアボカドのチーズグラタン",
+    "title_en": "Spicy and Creamy Avocado & Black Pepper Crab Gratin",
+    "description_ja": "悪魔的な甘辛な味わいを追求した、海老とクリーミーアボカドのチーズグラタン。黒胡椒を効かせた、意外な組み合わせが食欲をそそる一品。",
+    "description_en": "A spicy and creamy avocado and black pepper crab gratin with a surprising twist of umami that will surely tantalize your taste buds. ",
+    "occasion_ja": "パーティー、家族、友達と楽しむ時！",
+    "occasion_en": "Perfect for parties, family gatherings, and get-togethers with friends!",
+    "ingredients": [
+      {
+        "name": "黒胡椒",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "海老",
+        "amount": "200g"
+      },
+      {
+        "name": "クリーミーアボカド",
+        "amount": "1個"
+      },
+      {
+        "name": "ピザ用チーズ",
+        "amount": "100g"
+      },
+      {
+        "name": "トマト",
+        "amount": "1個"
+      },
+      {
+        "name": "玉ねぎ",
+        "amount": "1/2個"
+      }
+    ],
+    "steps": [
+      "1. 対象のエビを、塩胡椒で味付けし、180℃のオーブンで10分程度焼く。",
+      "2. フライパンで玉ねぎを炒め、トマトを投入して、火が通ったら、アボカドを加え、混ぜる。",
+      "3. 混ぜ合わせたアボカドとトマトのソースを、熱したチーズに絡めてグラタン型に盛り付ける。",
+      "4. オーブンで15分加熱し、完成。"
+    ],
+    "prompt": "Close-up shot of a cheesy, creamy avocado and crab gratin, with black pepper sprinkled on top and a smoky aroma, in an oven-baked dish. ",
+    "filename": "recipe_1798218060.jpg",
+    "date": "2026-12-25 17:03:51",
+    "timestamp": 1798218060,
+    "likes": 0,
+    "views": 451
+  },
+  {
     "id": "recipe_1798192136",
     "category": "side",
     "category_ja": "サイド",
