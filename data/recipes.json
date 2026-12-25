@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1798164329",
+    "category": "snack",
+    "category_ja": "軽食",
+    "title_ja": "とろけるチーズ × タッカルビチキン：悪魔的甘辛チーズクレープ！",
+    "title_en": "Spicy Cheese & Gochujang Chicken Wraps: Devilishly Sweet and Spicy",
+    "description_ja": "とろけるチーズとタッカルビチンの絶妙な組み合わせが、驚くほど美味しい悪魔的なクレープに！辛味と甘味が絶妙に調和し、口に広がる魅惑的な食感が楽しめます。",
+    "description_en": "A devilishly delicious, cheesy and spicy wrap featuring the perfect combination of melted cheese and gochujang chicken! The bold and sweet flavors will take you on a sensory journey.",
+    "occasion_ja": "パーティーやバーベキューのサイドメニューにぴったり！",
+    "occasion_en": "Perfect as a side dish for parties and barbecues!",
+    "ingredients": [
+      {
+        "name": "タッカルビチキン",
+        "amount": "適量"
+      },
+      {
+        "name": "とろけるチーズ",
+        "amount": "適量"
+      },
+      {
+        "name": "甘辛マヨネーズ",
+        "amount": "適量"
+      },
+      {
+        "name": "クレープ生地",
+        "amount": "適量"
+      },
+      {
+        "name": "ごま油",
+        "amount": "適量"
+      }
+    ],
+    "steps": [
+      "1. タッカルビチンの表面に甘辛マヨネーズをつけます。",
+      "2. クレープ生地にタッカルビチキンを包み込み、とろけるチーズを乗せます。",
+      "3. クレープ生地をクレープの形に広げ、ごま油をかけます。",
+      "4. クレープを焼きます。"
+    ],
+    "prompt": "Close-up shot of a cheesy and spicy gochujang chicken wrap with a melted cheese crown and a dramatic smoking effect.",
+    "filename": "recipe_1798164329.jpg",
+    "date": "2026-12-25 02:07:56",
+    "timestamp": 1798164329,
+    "likes": 0,
+    "views": 207
+  },
+  {
     "id": "recipe_1798149246",
     "category": "side/snack",
     "category_ja": "サイド/スナック",
