@@ -1,5 +1,55 @@
 [
   {
+    "id": "recipe_1798192136",
+    "category": "side",
+    "category_ja": "サイド",
+    "title_ja": "悪魔的クリーミーアボカド＆黒胡椒 海老グラタン: 絶品甘辛 explosión！",
+    "title_en": "Creamy Avocado & Black Pepper Eel Gratin: Explosive Sweet & Spicy Blast!",
+    "description_ja": "とろけるクリーミーアボカドと黒胡椒のハーモニー、そして海藻の奥深い旨味、悪魔的な甘辛な味わい！",
+    "description_en": "Creamy avocado and black pepper, with a touch of seaweed's umami, this dish delivers a sweet and spicy explosion of flavors you won't forget!",
+    "occasion_ja": "パーティーや飲み会、特別な夜にぴったり！",
+    "occasion_en": "Perfect for parties, gatherings, and special occasions!",
+    "ingredients": [
+      {
+        "name": "海老",
+        "amount": "150g"
+      },
+      {
+        "name": "クリーミーアボカド",
+        "amount": "150g"
+      },
+      {
+        "name": "黒胡椒",
+        "amount": "適量"
+      },
+      {
+        "name": "玉ねぎ",
+        "amount": "1個"
+      },
+      {
+        "name": "チーズ",
+        "amount": "適量"
+      },
+      {
+        "name": "パセリ",
+        "amount": "適量"
+      }
+    ],
+    "steps": [
+      "海老を1cm角にカットし、塩コショウで軽く下味をつける。",
+      "フライパンにオリーブオイルを熱し、玉ねぎを炒める。",
+      "アボカドをみじん切りにし、玉ねぎに混ぜ込む。",
+      "海老、アボカド、玉ねぎの材料を混ぜ合わせ、チーズを適量加え、パセリを散らす。",
+      "グラタン皿に材料を盛り、チーズをトッピング。オーブンで150℃で20分焼く。"
+    ],
+    "prompt": "A close-up shot of the creamy avocado gratin with black pepper and seared eel, topped with a sprinkle of parsley. The dish is steaming and has a golden crust. The background should be a rustic kitchen with wood elements, and the overall lighting should be warm and inviting.",
+    "filename": "recipe_1798192136.jpg",
+    "date": "2026-12-25 09:50:58",
+    "timestamp": 1798192136,
+    "likes": 0,
+    "views": 426
+  },
+  {
     "id": "recipe_1798164329",
     "category": "snack",
     "category_ja": "軽食",
