@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1798235698",
+    "category": "side",
+    "category_ja": "サイドdish",
+    "title_ja": "悪魔的クリーミーアボカドと海老のチーズチーズ爆風！",
+    "title_en": "Creamy Avocado & Salmon Cheese Explosion!",
+    "description_ja": "クリーミーアボカドの甘酸っぱさと、海の香りが漂う、悪魔的な美味しさのチーズチーズ爆風！",
+    "description_en": "A creamy and tangy explosion of flavors with the sweet and savory aroma of sea and cheese.",
+    "occasion_ja": "パーティーやBBQにぴったりな一品",
+    "occasion_en": "Great for parties and BBQs!",
+    "ingredients": [
+      {
+        "name": "生アボカド",
+        "amount": "1個"
+      },
+      {
+        "name": "塩鮭",
+        "amount": "200g"
+      },
+      {
+        "name": "クリーミーチーズ",
+        "amount": "100g"
+      },
+      {
+        "name": "パルメザンチーズ",
+        "amount": "50g"
+      },
+      {
+        "name": "生クリーム",
+        "amount": "100ml"
+      }
+    ],
+    "steps": [
+      "アボカドを一口大にカットし、塩鮭を細長く切り、それぞれを別々に準備します。",
+      "ボウルに生クリームとクリーミーチーズを入れて混ぜ合わせ、混ぜ合わせる。",
+      "鮭とアボカドをボウルに入れます。",
+      "準備したチーズ液をアボカドと鮭のボウルに入れます。混ぜ合わせ、チーズ液が全体に浸透したら、仕上げにパルメザンチーズをトッピングし、冷まして完成です。"
+    ],
+    "prompt": "A close-up shot of a creamy, cheesy, and delicious salmon and avocado dish in a modern kitchen, with a bright and inviting feel.",
+    "filename": "recipe_1798235698.jpg",
+    "date": "2026-12-25 21:55:52",
+    "timestamp": 1798235698,
+    "likes": 0,
+    "views": 271
+  },
+  {
     "id": "recipe_1798218060",
     "category": "グラタン",
     "category_ja": "グラタン",
