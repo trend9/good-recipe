@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1798327199",
+    "category": "side",
+    "category_ja": "サイド",
+    "title_ja": "完熟トマト×モッツァレラ：悪魔的甘辛チーズグラタン",
+    "title_en": "Ultimate Smoked Tomato & Mozzarella Cheese Grated",
+    "description_ja": "トマトの甘さとモッツァレラのクリーミーさが最高の組み合わせ。チーズとトマトの甘辛な味わいをお楽しみください。",
+    "description_en": "Smoked tomato and mozzarella cheese combination, a taste bud adventure! Creamy and sweet tomato flavors meet the tanginess of mozzarella for a delicious experience.",
+    "occasion_ja": "パーティーやBBQにもぴったり",
+    "occasion_en": "Perfect for parties and BBQs!",
+    "ingredients": [
+      {
+        "name": "完熟トマト",
+        "amount": "1個"
+      },
+      {
+        "name": "モッツァレラチーズ",
+        "amount": "150g"
+      },
+      {
+        "name": "生クリーム",
+        "amount": "50ml"
+      },
+      {
+        "name": "塩",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "黒胡椒",
+        "amount": "小さじ1/2"
+      }
+    ],
+    "steps": [
+      "1. 完熟トマトを半分に切り、塩を振る。\n",
+      "2. モッツァレラチーズをボウルに入れ、生クリームを加えて混ぜる。\n",
+      "3. トマトの表面を軽く塗る。\n",
+      "4. Ovenで180℃で15分焼く。"
+    ],
+    "prompt": "Close-up shot of a cheese and tomato gratin dish, with a warm oven light and steam, and cheese melting on top of tomato slices. Garnished with fresh herbs.",
+    "filename": "recipe_1798327199.jpg",
+    "date": "2026-12-26 23:21:39",
+    "timestamp": 1798327199,
+    "likes": 0,
+    "views": 384
+  },
+  {
     "id": "recipe_1798314871",
     "category": "グラタン",
     "category_ja": "グラタン",
