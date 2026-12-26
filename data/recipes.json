@@ -1,5 +1,55 @@
 [
   {
+    "id": "recipe_1798314871",
+    "category": "グラタン",
+    "category_ja": "グラタン",
+    "title_ja": "悪魔的クリーミーアボカド＆黒胡椒 海老グラタン: 絶品甘辛爆発！",
+    "title_en": "Devilishly Creamy Avocado & Black Pepper Shrimp Gratin: Explosive Sweet & Spicy!",
+    "description_ja": "悪魔的クリーミーアボカドと黒胡椒のスパイシーな風味で、濃厚な味わいがたまらない！海老の旨味も爆発！",
+    "description_en": "An explosion of flavor with creamy avocado, black pepper, and shrimp! This dish will leave your taste buds wanting more.",
+    "occasion_ja": "おもてなしに最適な一品",
+    "occasion_en": "Perfect for a party or a special occasion.",
+    "ingredients": [
+      {
+        "name": "生海老",
+        "amount": "200g"
+      },
+      {
+        "name": "クリーミーアボカド",
+        "amount": "150g"
+      },
+      {
+        "name": "黒胡椒",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "塩",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "溶かしバター",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "チーズ",
+        "amount": "適量"
+      }
+    ],
+    "steps": [
+      "1. 生海老は洗って、キッチンペーパーで水分を拭き取る。",
+      "2. 溶かしバターを鍋に入れ、中火で熱し、アボカドを加えて混ぜながら加熱する。",
+      "3. 混ぜながら、黒胡椒、塩を加え、なめらかになるまで混ぜる。",
+      "4. 生え海老を加え、全体を混ぜる。",
+      "5. チーズを溶かし、グラタンの表面にチーズを乗せる。"
+    ],
+    "prompt": "Close-up photo of a creamy, cheesy, and spicy shrimp gratin with a sprinkle of black pepper and a beautiful cheese crust. The dish is rich, inviting, and visually appealing.",
+    "filename": "recipe_1798314871.jpg",
+    "date": "2026-12-26 19:55:53",
+    "timestamp": 1798314871,
+    "likes": 0,
+    "views": 382
+  },
+  {
     "id": "recipe_1798299063",
     "category": "side",
     "category_ja": "サイド",
