@@ -1,5 +1,54 @@
 [
   {
+    "id": "recipe_1798273154",
+    "category": "サイドディッシュ",
+    "category_ja": "サイドディッシュ",
+    "title_ja": "悪魔的唐揚げマヨネーズソース！サクサク＆甘辛！",
+    "title_en": "Sweet and Spicy Fried Chicken with Honey-Mayonnaise Sauce",
+    "description_ja": "悪魔的な甘辛さで、サクサクの唐揚げに、濃厚なマヨネーズソースが絡み合う！ 意外な組み合わせが、まるで悪魔の創造品のような美味しさに。",
+    "description_en": "A sweet and spicy fried chicken with a creamy honey-mayo sauce - A tastebud-bending, unexpected combination!  The perfect recipe for those who love unexpected and delicious creations.",
+    "occasion_ja": "パーティーや飲み会に！",
+    "occasion_en": "Party or casual gathering!",
+    "ingredients": [
+      {
+        "name": "鶏肉",
+        "amount": "100g"
+      },
+      {
+        "name": "小麦粉",
+        "amount": "大さじ3"
+      },
+      {
+        "name": "卵",
+        "amount": "1個"
+      },
+      {
+        "name": "ハニーマヨネーズ",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "唐辛子",
+        "amount": "お好みで"
+      },
+      {
+        "name": "塩",
+        "amount": "少々"
+      }
+    ],
+    "steps": [
+      "鶏肉を一口大に切り、小麦粉をまぶす。",
+      "卵を溶き、鶏肉に付けてから、ハニーマヨネーズ、唐辛子を入れて混ぜる。",
+      "フライパンに油をひき、鶏肉を焼いて両面をカリッと焼き上げる。",
+      "完成したら、レモン汁を垂らす。"
+    ],
+    "prompt": "A closeup photo of fried chicken with honey-mayo sauce on a plate, with a golden-brown crust and a slightly sour taste.",
+    "filename": "recipe_1798273154.jpg",
+    "date": "2026-12-26 08:22:14",
+    "timestamp": 1798273154,
+    "likes": 0,
+    "views": 422
+  },
+  {
     "id": "recipe_1798235698",
     "category": "side",
     "category_ja": "サイドdish",
