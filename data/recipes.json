@@ -1,5 +1,55 @@
 [
   {
+    "id": "recipe_1798299063",
+    "category": "side",
+    "category_ja": "サイド",
+    "title_ja": "悪魔的サーモンとアボカドのチーズタルタル風グラタン",
+    "title_en": "Salmon and Avocado Cheese Gratin with Devilish Twist",
+    "description_ja": "悪魔的な甘辛な味わいを追求した、サーモンとアボカドのチーズグラタン。サクサクとした食感とクリーミーなアボカドが、贅沢な一品に。",
+    "description_en": "A devilishly delicious salmon and avocado cheese gratin with a sweet and savory twist. This creamy, cheesy gratin boasts a delightful crunch and a decadent texture.",
+    "occasion_ja": "パーティーや特別な日にぴったり",
+    "occasion_en": "Perfect for parties and special occasions",
+    "ingredients": [
+      {
+        "name": "サーモン",
+        "amount": "150g"
+      },
+      {
+        "name": "アボカド",
+        "amount": "100g"
+      },
+      {
+        "name": "チーズ",
+        "amount": "50g"
+      },
+      {
+        "name": "小麦粉",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "牛乳",
+        "amount": "100ml"
+      },
+      {
+        "name": "バター",
+        "amount": "大さじ1"
+      }
+    ],
+    "steps": [
+      "サーモンを1cm幅に切る。",
+      "アボカドは皮をむき、大きめな塊にカットする。",
+      "チーズを1cm角にカットする。",
+      "小麦粉を大さじ1と牛乳を混ぜ合わせ、バターを加えて溶かしながら、チーズとアボカドを混ぜ合わせる。",
+      "サーモンとアボカド、チーズの混合物を皿に盛り、グラタンを完成"
+    ],
+    "prompt": "A close-up shot of a beautifully plated salmon and avocado cheese gratin, with a decadent cheese and creamy texture. The dish is adorned with a scattering of herbs and a dash of color, creating an artistic and enticing visual",
+    "filename": "recipe_1798299063.jpg",
+    "date": "2026-12-26 15:33:07",
+    "timestamp": 1798299063,
+    "likes": 0,
+    "views": 174
+  },
+  {
     "id": "recipe_1798273154",
     "category": "サイドディッシュ",
     "category_ja": "サイドディッシュ",
