@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1798391852",
+    "category": "dessert",
+    "category_ja": "デザート",
+    "title_ja": "ローストビーフ×特製オニオンソース：悪魔の甘辛チーズグラタン風",
+    "title_en": "Roasted Beef x Spicy Onion Sauce: Devilish Sweet & Sour Cheese Gratin",
+    "description_ja": "濃厚なローストビーフと、スパイシーなオニオンソースの組み合わせで、チーズの濃厚なコクがさらに爆発！ 悪魔的な甘辛で、まるで高級レストランのグラタンを味わえる、家庭で簡単に作れるレシピ！",
+    "description_en": "Combining the rich taste of roasted beef with a spicy onion sauce, this devilishly delicious dish will give you a cheese gratin experience in your own kitchen! A decadent and easy-to-make recipe with a unique twist of flavor.",
+    "occasion_ja": "特別な日のディナーにぴったり！",
+    "occasion_en": "Perfect for a special dinner party",
+    "ingredients": [
+      {
+        "name": "ローストビーフ",
+        "amount": "200g"
+      },
+      {
+        "name": "玉ねぎ",
+        "amount": "1個"
+      },
+      {
+        "name": "オニオンソース",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "チーズ",
+        "amount": "50g"
+      },
+      {
+        "name": "グラタンソース",
+        "amount": "大さじ2"
+      }
+    ],
+    "steps": [
+      "1. ローストビーフを一口サイズにカットし、玉ねぎは薄切りにする。",
+      "2. オニオンソースを鍋に入れ、弱火で煮詰める。",
+      "3. チーズとグラタンソースを加え、混ぜ合わせる。",
+      "4. 弱火で加熱し、チーズが溶けて全体に絡むまで煮込む。"
+    ],
+    "prompt": "Close-up shot of a cheese gratin dish with a rich and creamy filling, smoky and savory aroma, and cheese melting over roasted beef and onion sauce",
+    "filename": "recipe_1798391852.jpg",
+    "date": "2026-12-27 17:20:27",
+    "timestamp": 1798391852,
+    "likes": 0,
+    "views": 187
+  },
+  {
     "id": "recipe_1798343586",
     "category": "pasta",
     "category_ja": "パスタ",
