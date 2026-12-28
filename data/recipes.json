@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1798422966",
+    "category": "side",
+    "category_ja": "サイド",
+    "title_ja": "サクサクポテトのチーズソース！悪魔のグラタン風",
+    "title_en": "Potato Crunch Cheese Sauce! - Devilish Graalatin",
+    "description_ja": "サクサクポテトとクリーミーチーズソースの組み合わせが、悪魔の美味しさを超えたグラタン！見た目も鮮やかな、インスタ映えも抜群！",
+    "description_en": "This devilish creation is the perfect balance of crispy potato and creamy cheese sauce, for a dish that looks as delicious as it tastes! Instagrammable and oh-so-satisfying.",
+    "occasion_ja": "パーティーやBBQなど、おやつとしても楽しめる一品",
+    "occasion_en": "A perfect side dish for parties and BBQ, or a treat on its own!",
+    "ingredients": [
+      {
+        "name": "じゃがいも",
+        "amount": "2個"
+      },
+      {
+        "name": "チーズ",
+        "amount": "100g"
+      },
+      {
+        "name": "牛乳",
+        "amount": "100ml"
+      },
+      {
+        "name": "バター",
+        "amount": "10g"
+      },
+      {
+        "name": "塩",
+        "amount": "適量"
+      }
+    ],
+    "steps": [
+      "じゃがいもを1cm角に切り、180℃のオーブンで15分焼きます。",
+      "チーズ、牛乳、バターをボウルに入れて混ぜます。塩も適量",
+      "焼いたじゃがいもをボウルに入れて、チーズソースをかけます。",
+      "180℃のオーブンで5分加熱し、完成。"
+    ],
+    "prompt": "A close-up shot of a delicious potato gratin with creamy cheese sauce on a rustic wooden plate. Dramatic lighting and a hint of smoke",
+    "filename": "recipe_1798422966.jpg",
+    "date": "2026-12-28 01:57:49",
+    "timestamp": 1798422966,
+    "likes": 0,
+    "views": 231
+  },
+  {
     "id": "recipe_1798408130",
     "category": "side",
     "category_ja": "サイドディッシュ",
