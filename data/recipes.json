@@ -1,5 +1,54 @@
 [
   {
+    "id": "recipe_1798449260",
+    "category": "パスタ",
+    "category_ja": "パスタ",
+    "title_ja": "明太子レモンクリームパスタ：悪魔の甘酸爽快！",
+    "title_en": "Devilishly Delicious Lemon Cream Pasta with Spicy Mayo",
+    "description_ja": "いつもの明太子レモンクリームパスタに、意外な要素をプラス！辛味を加え、爽快な味わいがさらに進化！",
+    "description_en": "Take your usual lemon cream pasta to a new level with a devilishly delicious twist!  This recipe adds a kick with a spicy mayo topping.",
+    "occasion_ja": "パーティー、おもてなし、特別な日の食事にぴったり",
+    "occasion_en": "Great for parties, dinners, and special occasions",
+    "ingredients": [
+      {
+        "name": "明太子",
+        "amount": "1個"
+      },
+      {
+        "name": "パスタ",
+        "amount": "200g"
+      },
+      {
+        "name": "レモン",
+        "amount": "1個"
+      },
+      {
+        "name": "マヨネーズ",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "唐辛子",
+        "amount": "お好みで"
+      },
+      {
+        "name": "塩",
+        "amount": "少々"
+      }
+    ],
+    "steps": [
+      "1. 明太子の旨味を最大限に引き出すために、明太子を細かく刻んでおく。",
+      "2. パスタを茹でる。",
+      "3. レモン汁とマヨネーズを混ぜる。",
+      "4. 明太子とレモンクリームパスタを混ぜ合わせ、お好みで唐辛子をトッピングする。"
+    ],
+    "prompt": "Close-up shot of devilishly delicious lemon cream pasta with spicy mayo topping on a white plate, with a splash of lemon juice in the corner, Ghibli style",
+    "filename": "recipe_1798449260.jpg",
+    "date": "2026-12-28 09:15:30",
+    "timestamp": 1798449260,
+    "likes": 0,
+    "views": 360
+  },
+  {
     "id": "recipe_1798422966",
     "category": "side",
     "category_ja": "サイド",
