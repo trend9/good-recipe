@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1798490088",
+    "category": "dessert",
+    "category_ja": "デザート",
+    "title_ja": "焼き芋×とろけるバターカラメル：悪魔の甘酸爽快！",
+    "title_en": "Roasted Sweet Potato x Toasted Butter Caramel: Devilish Sweet and Tangy Delight!",
+    "description_ja": "焼き芋の甘さと、とろけるバターカラメルが絶妙なハーモニー。SNS映えも抜群！悪魔的美味しさに、あなたも魅了されるはず！",
+    "description_en": "A devilishly delicious combo of roasted sweet potato with a molten, butter-caramel topping, perfect for Instagram and a real taste treat! Be prepared to be captivated by this unique and delicious dish!",
+    "occasion_ja": "特別なディナーや、特別な日にも最適なデザートレシピ",
+    "occasion_en": "Perfect for special dinners or a special occasion dessert",
+    "ingredients": [
+      {
+        "name": "焼き芋",
+        "amount": "1個"
+      },
+      {
+        "name": "バター",
+        "amount": "50g"
+      },
+      {
+        "name": "砂糖",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "水",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "カラメルソース",
+        "amount": "適量"
+      }
+    ],
+    "steps": [
+      "焼き芋を一口サイズに切って、焼き目をつける。",
+      "バターと砂糖を混ぜ、弱火で溶かす。",
+      "溶けたバターと砂糖を焼き芋に加え、全体をコーティングする。",
+      "焼き芋を盛り付ける。カラメルソースを添え、仕上げにする。"
+    ],
+    "prompt": "Close up shot of a golden roasted sweet potato, drizzled with molten butter caramel, looking delicious.  The background should be simple and elegant, like a white marble table.",
+    "filename": "recipe_1798490088.jpg",
+    "date": "2026-12-28 20:37:28",
+    "timestamp": 1798490088,
+    "likes": 0,
+    "views": 161
+  },
+  {
     "id": "recipe_1798449260",
     "category": "パスタ",
     "category_ja": "パスタ",
