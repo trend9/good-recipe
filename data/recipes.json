@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1798545493",
+    "category": "dessert",
+    "category_ja": "デザート",
+    "title_ja": "とろける半熟卵＆デミグラスハンバーグのチーズグラタン：悪魔の甘酸爽快！",
+    "title_en": "Devilishly Delicious: Creamy Egg & Demi-Glace Ham Burger Cheese Gratin",
+    "description_ja": "とろける半熟卵とデミグラスハンバーグが、チーズで包まれた濃厚な味わいが、悪魔的美味しさ！まるで魔法のグラタンで、舌を驚かせます！",
+    "description_en": "A cheesy gratin with creamy eggs and demi-glace hamburger, a devilishly delicious fusion of flavors that will leave you wanting more! This unique creation is sure to enchant your taste buds!",
+    "occasion_ja": "特別な日のディナーに、ぜひ試してみて下さい！",
+    "occasion_en": "Perfect for a special dinner. Try this recipe out! ",
+    "ingredients": [
+      {
+        "name": "半熟卵",
+        "amount": "2個"
+      },
+      {
+        "name": "デミグラスハンバーグ",
+        "amount": "2個"
+      },
+      {
+        "name": "モッツァレラチーズ",
+        "amount": "100g"
+      },
+      {
+        "name": "クリームチーズ",
+        "amount": "50g"
+      },
+      {
+        "name": "グラタンソース",
+        "amount": "適量"
+      }
+    ],
+    "steps": [
+      "1. デミグラスハンバーグを焼きます。",
+      "2. 卵を半分に割って、卵黄と卵白に分ける。",
+      "3. チーズ、クリームチーズ、グラタンソースを混ぜ合わせ、卵白と卵黄を混ぜ合わせる。",
+      "4. ボウルにハンバーグ、チーズと卵白と卵黄の混合物を入れて、熱したグラタンソースをかける。"
+    ],
+    "prompt": "A cheesy, bubbly gratin with a juicy demi-glace hamburger in the center. The egg mixture is oozing out. A magical, delicious and elegant creation.",
+    "filename": "recipe_1798545493.jpg",
+    "date": "2026-12-29 12:00:57",
+    "timestamp": 1798545493,
+    "likes": 0,
+    "views": 239
+  },
+  {
     "id": "recipe_1798514739",
     "category": "dessert",
     "category_ja": "デザート",
