@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1798514739",
+    "category": "dessert",
+    "category_ja": "デザート",
+    "title_ja": "バナナ×キャラメルブリュレの「悪魔的」デザートグラタン",
+    "title_en": "Banana Caramel Brulee Cheesecake",
+    "description_ja": "完熟バナナの甘酸っぱさとキャラメルブリュレの濃厚な甘さが、濃厚なチーズグラタンに融合。見た目も華やかで、まさに悪魔的な美味しさ！",
+    "description_en": "Combines the sweetness and tangy banana with the rich caramel brulee topping to create a decadent cheesecake in a creamy cheese form. This dessert is visually appealing and offers a unique and delicious devilishly good experience.",
+    "occasion_ja": "特別な日に。プレゼントにもぴったり",
+    "occasion_en": "Perfect for special occasions, also a great gift idea!",
+    "ingredients": [
+      {
+        "name": "完熟バナナ",
+        "amount": "1個"
+      },
+      {
+        "name": "キャラメル",
+        "amount": "適量"
+      },
+      {
+        "name": "チーズ",
+        "amount": "200g"
+      },
+      {
+        "name": "生クリーム",
+        "amount": "100ml"
+      },
+      {
+        "name": "パンプキン",
+        "amount": "1個"
+      }
+    ],
+    "steps": [
+      "1. パンプキンを皮ごと焼いて、中身を潰し、チーズと混ぜる。",
+      "2. パンプキンチーズを牛乳で溶き、滑らかになるまで混ぜる。",
+      "3. 完熟バナナをカットし、キャラメルを塗る。",
+      "4. パンプキンチーズグラタンをキャラメルとバナナの生地に詰める。"
+    ],
+    "prompt": "A close-up shot of a cheesecake with caramelized banana and a sprinkling of cinnamon powder, with warm, inviting lights and a rustic feel.",
+    "filename": "recipe_1798514739.jpg",
+    "date": "2026-12-29 03:27:21",
+    "timestamp": 1798514739,
+    "likes": 0,
+    "views": 321
+  },
+  {
     "id": "recipe_1798490088",
     "category": "dessert",
     "category_ja": "デザート",
