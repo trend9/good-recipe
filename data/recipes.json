@@ -1,5 +1,51 @@
 [
   {
+    "id": "recipe_1798572829",
+    "category": "Side",
+    "category_ja": "サイドディッシュ",
+    "title_ja": "悪魔的！サクサク唐揚げマヨネーズクリームグラタン",
+    "title_en": "Devilish! Fried Chicken Mayonnaise Cream Gratin",
+    "description_ja": "サクサク唐揚げの旨みをさらに引き出す、悪魔的クリーミーグラタン。マヨネーズとクリームチーズの組み合わせで、口の中でとろける幸せ！",
+    "description_en": "A devilishly creamy gratin that elevates the crispy fried chicken. A combination of mayonnaise and cream cheese creates a smooth, melt-in-your-mouth sensation!",
+    "occasion_ja": "パーティーや家族で楽しめる、特別なディナー",
+    "occasion_en": "Perfect for parties and family dinners, this dish adds a special touch to any meal",
+    "ingredients": [
+      {
+        "name": "唐揚げ",
+        "amount": "適量"
+      },
+      {
+        "name": "マヨネーズ",
+        "amount": "適量"
+      },
+      {
+        "name": "クリームチーズ",
+        "amount": "適量"
+      },
+      {
+        "name": "パプリカ",
+        "amount": "適量"
+      },
+      {
+        "name": "卵",
+        "amount": "2個"
+      }
+    ],
+    "steps": [
+      "1. 唐揚げを揚げ、マヨネーズと混ぜ合わせたクリームチーズを塗る。",
+      "2. パプリカを薄切りにする。",
+      "3. 卵を溶いて、パプリカを加え、ボウルに混ぜる。",
+      "4. グラタン皿に、揚げた唐揚げを敷き詰める。",
+      "5. 上にクリームチーズと卵の溶き卵の溶き卵を、パプリカと唐揚げが混ざり合ったグラタンを作ります。"
+    ],
+    "prompt": "Close-up photo of devilish creamy gratin with fried chicken, creamy sauce, and paprika. Focus on the texture, colors, and a bit of steam.",
+    "filename": "recipe_1798572829.jpg",
+    "date": "2026-12-29 19:34:57",
+    "timestamp": 1798572829,
+    "likes": 0,
+    "views": 476
+  },
+  {
     "id": "recipe_1798545493",
     "category": "dessert",
     "category_ja": "デザート",
