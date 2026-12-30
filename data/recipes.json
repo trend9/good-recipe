@@ -1,5 +1,54 @@
 [
   {
+    "id": "recipe_1798670426",
+    "category": "パスタ",
+    "category_ja": "パスタ",
+    "title_ja": "明太子×レモンクリーム生パスタ：悪魔の甘酸爽快！明太マヨネーズソースの生パスタ",
+    "title_en": "Spicy Lemon Cream Pasta with Creamy Mayo: Devilish Sweet & Sour Delight",
+    "description_ja": "悪魔的な甘酸っぱさと、明太子の独特の旨味と、レモンクリームの爽やかな味わい。生パスタの食感を活かした、斬新な味わいを体験しよう！",
+    "description_en": "Devilishly sweet and sour with a spicy kick and a subtle citrus tang. This pasta dish utilizes the vibrant freshness of fresh pasta. Get ready to experience a unique and devilishly delicious flavor.",
+    "occasion_ja": "パーティーや特別な日には、ぜひ試してみてほしい！",
+    "occasion_en": "Perfect for party and special occasions! ",
+    "ingredients": [
+      {
+        "name": "生パスタ",
+        "amount": "150g"
+      },
+      {
+        "name": "明太子",
+        "amount": "1個"
+      },
+      {
+        "name": "レモン",
+        "amount": "1個"
+      },
+      {
+        "name": "マヨネーズ",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "塩",
+        "amount": "少々"
+      },
+      {
+        "name": "胡椒",
+        "amount": "少々"
+      }
+    ],
+    "steps": [
+      "1. パスタを茹でる。",
+      "2. 明太子をボウルに入れてマヨネーズとレモン汁を加え、混ぜる。",
+      "3. 生パスタを皿に盛り、明太マヨネーズソースをたらす。",
+      "4. パルメザンチーズを乗せて、お好みで胡椒で塩味を調整する。"
+    ],
+    "prompt": "A close-up photo of a plate of freshly cooked pasta with a creamy mayo sauce and a sprinkle of Parmesan cheese.",
+    "filename": "recipe_1798670426.jpg",
+    "date": "2026-12-30 22:41:48",
+    "timestamp": 1798670426,
+    "likes": 0,
+    "views": 399
+  },
+  {
     "id": "recipe_1798649247",
     "category": "side",
     "category_ja": "サイド",
