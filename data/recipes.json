@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1798620990",
+    "category": "dessert",
+    "category_ja": "デザート",
+    "title_ja": "悪魔的トマトチーズグラタン: 完熟トマトの甘酸爽快な極上アレンジ",
+    "title_en": "Devilishly Delicious Tomato & Mozzarella Cheese Gratin: A New Level of Tomato Delight",
+    "description_ja": "完熟トマトの甘酸っぱさとモッツァレラチーズのクリーミーな味わいを、焼き上げたチーズの香ばしさで一層引き立てる、悪魔的美味しさのグラタンレシピ！",
+    "description_en": "A devilishly delicious gratin recipe that elevates the classic tomato and mozzarella cheese combination to new heights, with the added touch of a crispy, savory cheese crust.",
+    "occasion_ja": "特別な夜にぴったりな、華やかな一品",
+    "occasion_en": "Perfect for special occasions, a beautifully decadent dessert.",
+    "ingredients": [
+      {
+        "name": "完熟トマト",
+        "amount": "2個"
+      },
+      {
+        "name": "モッツァレラチーズ",
+        "amount": "200g"
+      },
+      {
+        "name": "塩",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "ブラックペッパー",
+        "amount": "少々"
+      },
+      {
+        "name": "バター",
+        "amount": "大さじ1"
+      }
+    ],
+    "steps": [
+      "1. トマトを輪切りにし、塩とブラックペッパーで味付けします。",
+      "2. 1. のトマトを耐熱皿に並べ、モッツァレラチーズを乗せます。",
+      "3. 2. にバターを少量加え、チーズを溶かし、トマトとチーズの組み合わせを焼き上げます。",
+      "4. 3. 焼き上がったグラタンは、お好みでハーブやスパイスを添えて、お召し上がりください。"
+    ],
+    "prompt": "Close-up shot of a cheesy tomato gratin with a crust of golden cheese,  soft and juicy tomatoes, and a sprinkle of herbs, ready to be served on a rustic plate.",
+    "filename": "recipe_1798620990.jpg",
+    "date": "2026-12-30 08:58:20",
+    "timestamp": 1798620990,
+    "likes": 0,
+    "views": 327
+  },
+  {
     "id": "recipe_1798592939",
     "category": "Pasta",
     "category_ja": "パスタ",
