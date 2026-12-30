@@ -1,5 +1,54 @@
 [
   {
+    "id": "recipe_1798592939",
+    "category": "Pasta",
+    "category_ja": "パスタ",
+    "title_ja": "明太子レモンクリームパスタ：悪魔の甘酸爽快！ × 抹茶の和風クリームパスタ",
+    "title_en": "Devilishly Delicious Lemon Cream Pasta: Matcha-flavored Creamy Pasta",
+    "description_ja": "明太子とレモンクリームの、爽やかな美味しさを抹茶でさらに引き立てる！まるで抹茶の香りを纏うような、一風変わったパスタのレシピ。",
+    "description_en": "Take the devilishly delicious lemon cream pasta to the next level with a touch of matcha. This unique twist combines the refreshing goodness of lemon cream with the subtle sweetness of matcha for a truly memorable pasta experience.",
+    "occasion_ja": "特別な日のお祝い、 or  日常の食卓に",
+    "occasion_en": "Perfect for special occasions or everyday meals",
+    "ingredients": [
+      {
+        "name": "明太子",
+        "amount": "1 boîte"
+      },
+      {
+        "name": "レモン汁",
+        "amount": "大さじ3"
+      },
+      {
+        "name": "生クリーム",
+        "amount": "250ml"
+      },
+      {
+        "name": "抹茶粉",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "パスタ",
+        "amount": "適量"
+      },
+      {
+        "name": "バター",
+        "amount": "大さじ1"
+      }
+    ],
+    "steps": [
+      "パスタを茹でる。",
+      "明太子、レモン汁、生クリーム、抹茶粉を混ぜる。",
+      "茹で上がったパスタを皿に盛り、明太子レモンクリームソースをかける。",
+      "バターを溶かし、パスタに絡ませる。"
+    ],
+    "prompt": "Close-up of a steaming bowl of pasta with bright green matcha, lemon juice, and creamy sauce, topped with a scattering of minced tuna, against a dark background",
+    "filename": "recipe_1798592939.jpg",
+    "date": "2026-12-30 01:10:43",
+    "timestamp": 1798592939,
+    "likes": 0,
+    "views": 203
+  },
+  {
     "id": "recipe_1798572829",
     "category": "Side",
     "category_ja": "サイドディッシュ",
