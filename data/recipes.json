@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1798649247",
+    "category": "side",
+    "category_ja": "サイド",
+    "title_ja": "焼き芋×とろけるバターカラメル：悪魔的甘酸爽快！グラタン",
+    "title_en": "Grilled Sweet Potato & Butter Caramel Gravy: A Devilishly Delicious and Crunchy Surprise",
+    "description_ja": "焼き芋の甘酸っぱさと、とろけるバターカラメルが絶妙なバランスで、一口食べたら止まらない美味しさに。悪魔的！",
+    "description_en": "The perfect balance of sweetness from the grilled sweet potato and the melt-in-your-mouth butter caramel creates a devilishly delicious and crunchy surprise in every bite.",
+    "occasion_ja": "パーティーやBBQ、特別な日の食事にも最適！",
+    "occasion_en": "Perfect for parties, BBQs, and special occasions!",
+    "ingredients": [
+      {
+        "name": "焼き芋",
+        "amount": "1個"
+      },
+      {
+        "name": "バター",
+        "amount": "大さじ3"
+      },
+      {
+        "name": "グラニュー糖",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "牛乳",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "溶かしバター",
+        "amount": "大さじ1"
+      }
+    ],
+    "steps": [
+      "1. 焼き芋を大きめにカットして、皮を剥きます。",
+      "2. 溶かしバターとグラニュー糖を混ぜ合わせ、バターが溶けたら、牛乳を加え、とろみがつくまで煮詰めます。",
+      "3. 焼き芋をバターカラメルソースに漬け込み、熱湯で1分程度加熱します。",
+      "4. グラタン皿に焼き芋を盛り付け、バタークリームソースを全体にかけます。"
+    ],
+    "prompt": "A close-up shot of a creamy and decadent grainy brown texture on a plate with the finished dish.  The background is in a dark brown and red color scheme, with a focus on the deliciousness of the dish. ",
+    "filename": "recipe_1798649247.jpg",
+    "date": "2026-12-30 16:49:08",
+    "timestamp": 1798649247,
+    "likes": 0,
+    "views": 262
+  },
+  {
     "id": "recipe_1798620990",
     "category": "dessert",
     "category_ja": "デザート",
