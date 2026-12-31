@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1798745136",
+    "category": "dessert",
+    "category_ja": "デザート",
+    "title_ja": "悪魔的！サクサク唐揚げマヨネーズクリームグラタン",
+    "title_en": "Devilishly Delicious! Crispy Fried Chicken Mayo Cream Gratin",
+    "description_ja": "サクサク唐揚げとマヨネーズの組み合わせが、まるで悪魔の舌を tantalize させる、極上のグラタン。甘酸っぱさがアクセントに、チーズで濃厚な味わいをさらに引き立てます。",
+    "description_en": "A devilishly delicious gratin where crispy fried chicken and mayo come together to tantalize your tastebuds. The sweet and sour tang adds a layer of complexity, enhanced by a rich and creamy cheese sauce.",
+    "occasion_ja": "クリスマスパーティーや大人向けディナーにぴったり",
+    "occasion_en": "Perfect for a Christmas party or a dinner for adults.",
+    "ingredients": [
+      {
+        "name": "唐揚げ",
+        "amount": "適量"
+      },
+      {
+        "name": "マヨネーズ",
+        "amount": "適量"
+      },
+      {
+        "name": "チーズ",
+        "amount": "適量"
+      },
+      {
+        "name": "牛乳",
+        "amount": "適量"
+      },
+      {
+        "name": "グラタンソース",
+        "amount": "適量"
+      }
+    ],
+    "steps": [
+      "1. フライパンで唐揚げを揚げる。",
+      "2. ボウルにマヨネーズ、牛乳、チーズを混ぜる。",
+      "3. グラタンソースを混ぜたチーズソースに、揚げた唐揚げを混ぜる。",
+      "4. グラタン皿にソースを流し込み、チーズを乗せる。"
+    ],
+    "prompt": "A close-up image of the devilish gratin, with a bright and delicious presentation. Show a perfect cheese melting, and delicious fried chicken peeking from the creamy sauce.",
+    "filename": "recipe_1798745136.jpg",
+    "date": "2026-12-31 19:26:56",
+    "timestamp": 1798745136,
+    "likes": 0,
+    "views": 181
+  },
+  {
     "id": "recipe_1798717965",
     "category": "グラタン",
     "category_ja": "グラタン",
