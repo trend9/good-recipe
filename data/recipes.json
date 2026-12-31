@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1798717965",
+    "category": "グラタン",
+    "category_ja": "グラタン",
+    "title_ja": "サクサクポテト × チーズのクリーミーな甘酸っぱさ：悪魔的グラタン風！",
+    "title_en": "Crispy Potato x Creamy Cheese: A Devilish Gourmet Twist!",
+    "description_ja": "サクサクとクリーミーな2つの美味しさを融合させた、悪魔的なグラタン風レシピ。意外な組み合わせで、口の中を一瞬で覆う、悪魔的な美味しさ！",
+    "description_en": "A devilish twist on the classic comfort food. This recipe combines crispy and creamy for a unique, unexpected, and deliciously addictive experience!.",
+    "occasion_ja": "パーティーや特別な日に、悪魔的な美味しさで驚かせましょう！",
+    "occasion_en": "Perfect for parties or special occasions, this devilish dish is sure to impress.",
+    "ingredients": [
+      {
+        "name": "ポテト",
+        "amount": "1kg"
+      },
+      {
+        "name": "チーズ",
+        "amount": "200g"
+      },
+      {
+        "name": "牛乳",
+        "amount": "200ml"
+      },
+      {
+        "name": "バター",
+        "amount": "50g"
+      },
+      {
+        "name": "醤油",
+        "amount": "1tsp"
+      }
+    ],
+    "steps": [
+      "1. ポテトを一口大に切る。",
+      "2. フライパンにバターを溶かし、ポテトを加える。",
+      "3. 弱火で両面を焼いて、塩胡椒を振る。",
+      "4. さらに、チーズを混ぜ、牛乳を加え、とろけるまで煮詰める。"
+    ],
+    "prompt": "A closeup shot of a steaming, cheesy, and golden potato gratin, with a dark, rich cheese sauce and a sprinkle of herbs, against a black background. ",
+    "filename": "recipe_1798717965.jpg",
+    "date": "2026-12-31 11:54:04",
+    "timestamp": 1798717965,
+    "likes": 0,
+    "views": 323
+  },
+  {
     "id": "recipe_1798670426",
     "category": "パスタ",
     "category_ja": "パスタ",
