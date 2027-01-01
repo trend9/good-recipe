@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1798794709",
+    "category": "dessert",
+    "category_ja": "デザート",
+    "title_ja": "黒蜜×きな粉もちもちアイス - 悪魔的な甘酸爽快！",
+    "title_en": "Black Honey & Kinako Soft Ice Cream - Devilishly Sweet & Sour Delight!",
+    "description_ja": "黒蜜ときな粉の組み合わせで、もちもちしたアイスに、悪魔的な甘酸っぱさが広がる！意外な美味しさに魅了されるはず。",
+    "description_en": "A devilishly sweet & sour delight awaits you with this unexpected combination of black honey and kinako soft ice cream. Get ready for a flavor explosion you won't forget!",
+    "occasion_ja": "特別な日には、デザートとして最適な一品",
+    "occasion_en": "A perfect dessert for special occasions",
+    "ingredients": [
+      {
+        "name": "もちもちアイス",
+        "amount": "1個"
+      },
+      {
+        "name": "黒蜜",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "きな粉",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "抹茶",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "牛乳",
+        "amount": "100ml"
+      }
+    ],
+    "steps": [
+      "もちもちアイスに黒蜜ときな粉を混ぜる",
+      "抹茶を加えて混ぜる",
+      "牛乳を混ぜる",
+      "冷まして、盛り付ける"
+    ],
+    "prompt": "Close-up shot of a delicious, soft, ice cream with a dollop of black honey and kinako powder. An artistic depiction of the dessert with a devilish, elegant, and playful vibe.",
+    "filename": "recipe_1798794709.jpg",
+    "date": "2027-01-01 09:13:31",
+    "timestamp": 1798794709,
+    "likes": 0,
+    "views": 265
+  },
+  {
     "id": "recipe_1798765689",
     "category": "dessert",
     "category_ja": "デザート",
