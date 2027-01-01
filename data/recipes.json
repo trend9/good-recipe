@@ -1,5 +1,52 @@
 [
   {
+    "id": "recipe_1798765689",
+    "category": "dessert",
+    "category_ja": "デザート",
+    "title_ja": "炙りチャーシュー × 濃厚焦がしにんにく醤油の「悪魔的」チーズケーキ",
+    "title_en": "Charbroiled Pork Belly & Rich Garlic Pepper Cheese Cake (Devilish)",
+    "description_ja": "とろけるチーズケーキに、炙りチャーシューと濃厚焦がしにんにく醤油の組み合わせ。まるで悪魔が作ったみたい！一口食べれば、世界を虜にする絶品チーズケーキに。",
+    "description_en": "Devilishly delicious cheesecake with a combination of charbroiled pork belly and rich garlic pepper sauce. A taste that's sure to take you to another world!",
+    "occasion_ja": "特別な日に、友達とシェアするデザートに最適",
+    "occasion_en": "Perfect dessert for a special occasion or to share with friends.",
+    "ingredients": [
+      {
+        "name": "チーズ",
+        "amount": "150g"
+      },
+      {
+        "name": "炙りチャーシュー",
+        "amount": "1枚"
+      },
+      {
+        "name": "濃厚焦がしにんにく醤油",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "卵",
+        "amount": "1個"
+      },
+      {
+        "name": "生クリーム",
+        "amount": "150ml"
+      }
+    ],
+    "steps": [
+      "1. チーズをケーキ型に流し込み、オーブンで20分焼く。",
+      "2. 生クリームと濃厚焦がしにんにく醤油を混ぜ、卵を加える。",
+      "3. チーズケーキに生地を塗り、炙りチャーシューを乗せる。",
+      "4. さらに、濃厚焦がしにんにく醤油を塗る。",
+      "5. 180℃で10分焼く。",
+      "6. お好みで、蜂蜜やシナモンなどを加える。"
+    ],
+    "prompt": "Close-up shot of a cheesecake with a charbroiled pork belly and garlic pepper sauce, with a sprinkle of cinnamon and honey, in a dark and stylish background. Anime style illustration.",
+    "filename": "recipe_1798765689.jpg",
+    "date": "2027-01-01 01:10:39",
+    "timestamp": 1798765689,
+    "likes": 0,
+    "views": 247
+  },
+  {
     "id": "recipe_1798745136",
     "category": "dessert",
     "category_ja": "デザート",
