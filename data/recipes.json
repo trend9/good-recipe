@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1798844969",
+    "category": "side",
+    "category_ja": "サイドディッシュ",
+    "title_ja": "サクサクポテト × クリーミーチーズソース：悪魔の甘酸爽快！グラタン風！",
+    "title_en": "Crispy Potato & Creamy Cheese Sauce: Devilish Sweet & Sour Delight! (Potato-Cheese Graplan)",
+    "description_ja": "サクサクポテトの食感とクリーミーなチーズソースの絶妙なハーモニー！悪魔的美味しさ！ 予想外の組み合わせが、あなたを魅了する一皿に。",
+    "description_en": "The perfect fusion of crispy potato's texture and creamy cheese sauce! Unforgettable devilish flavor! This unexpected combo will captivate your taste buds.",
+    "occasion_ja": " parties, gatherings, movie nights",
+    "occasion_en": " parties, gatherings, movie nights",
+    "ingredients": [
+      {
+        "name": "じゃがいも",
+        "amount": "1個"
+      },
+      {
+        "name": "チーズ",
+        "amount": "100g"
+      },
+      {
+        "name": "牛乳",
+        "amount": "50ml"
+      },
+      {
+        "name": "マヨネーズ",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "パセリ",
+        "amount": "適量"
+      }
+    ],
+    "steps": [
+      "1. じゃがいもを細長くカットします。",
+      "2. フライパンで油を熱し、じゃがいもを炒め、両面をこんがりと焼き上げます。",
+      "3. 弱火で牛乳、チーズ、マヨネーズを混ぜ合わせてチーズソースを作ります。",
+      "4. じゃがいもを盛り付け、チーズソースをかけ、パセリを散らします。"
+    ],
+    "prompt": "Close-up shot of the crispy potato & cheese sauce in a bowl with a sprinkle of parsley, slightly lit with a warm, inviting light",
+    "filename": "recipe_1798844969.jpg",
+    "date": "2027-01-01 23:10:25",
+    "timestamp": 1798844969,
+    "likes": 0,
+    "views": 234
+  },
+  {
     "id": "recipe_1798826074",
     "category": "dessert",
     "category_ja": "デザート",
