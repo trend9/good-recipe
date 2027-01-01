@@ -1,5 +1,54 @@
 [
   {
+    "id": "recipe_1798826074",
+    "category": "dessert",
+    "category_ja": "デザート",
+    "title_ja": "悪魔的！クリーミーな海老グラタン",
+    "title_en": "Devilishly Delicious! Creamy Crab & Avocado Gratin",
+    "description_ja": "クリーミーなアボカドと、海の幸の組み合わせが、悪魔的な美味しさを実現！  見た目も鮮やかなグラタンで、誰もが笑顔になる一品です。",
+    "description_en": "A devilishly delicious creamy crab and avocado gratin with a vibrant and enticing look.  This is sure to make everyone smile with its incredible taste.",
+    "occasion_ja": "パーティーや特別な日のお供にぴったり！",
+    "occasion_en": "Perfect for parties and special occasions!",
+    "ingredients": [
+      {
+        "name": "生クリーム",
+        "amount": "150g"
+      },
+      {
+        "name": "濃厚クリームチーズ",
+        "amount": "150g"
+      },
+      {
+        "name": "生で食べる海老 (200g)",
+        "amount": "200g"
+      },
+      {
+        "name": "アボカド (1個)",
+        "amount": "1個"
+      },
+      {
+        "name": "卵 (1個)",
+        "amount": "1個"
+      },
+      {
+        "name": "パプリカ (1個)",
+        "amount": "1個"
+      }
+    ],
+    "steps": [
+      "1. 海老を洗って、食べやすい大きさにカットする。アボカドは皮を剥き、細かく刻む。",
+      "2. 生クリーム、濃厚クリームチーズ、卵をボウルに入れてよく混ぜる。",
+      "3.  カットした海老とアボカドを、ボウルに入れたクリームチーズソースに混ぜ合わせる。",
+      "4.  パプリカの輪切りを、グラタンの容器に敷き詰めて、海老とアボカドのソースを乗せて、オーブンで15分焼く。"
+    ],
+    "prompt": "Close-up shot of a creamy and decadent crab and avocado gratin, topped with a vibrant red paprika slice. A warm and inviting photo style with a focus on the dish's texture and appearance.",
+    "filename": "recipe_1798826074.jpg",
+    "date": "2027-01-01 17:55:32",
+    "timestamp": 1798826074,
+    "likes": 0,
+    "views": 210
+  },
+  {
     "id": "recipe_1798794709",
     "category": "dessert",
     "category_ja": "デザート",
