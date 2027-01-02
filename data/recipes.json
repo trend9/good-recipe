@@ -1,5 +1,50 @@
 [
   {
+    "id": "recipe_1798890958",
+    "category": "side",
+    "category_ja": "サイド",
+    "title_ja": "とろとろデミハンバーグの卵焼き、悪魔的甘酸爽快グラタン！",
+    "title_en": "Devilish Creamy Eggplant & Demi-glace Burger Graatin",
+    "description_ja": "とろけるデミグラスハンバーグと半熟卵の絶妙な組み合わせで、悪魔的甘酸爽快なグラタン！ 濃厚なデミグラスソースと卵の旨味を、カリカリとした食感が楽しめるグラタンで完成します。",
+    "description_en": "A devilishly delicious take on the classic French gratin with a decadent mix of Demi-glace beef and creamy egg yolk. This combination delivers a devilishly sweet, sour, and satisfying experience, with a crunchy texture that elevates the taste.",
+    "occasion_ja": "パーティーや特別な日に、みんなで楽しめる悪魔的な味わい",
+    "occasion_en": "Perfect for parties and special occasions, this devilishly delicious and fun side dish is sure to impress.",
+    "ingredients": [
+      {
+        "name": "デミグラスハンバーグ",
+        "amount": "適量"
+      },
+      {
+        "name": "卵",
+        "amount": "2個"
+      },
+      {
+        "name": "チーズ",
+        "amount": "適量"
+      },
+      {
+        "name": "バター",
+        "amount": "適量"
+      },
+      {
+        "name": "お好みで、野菜の煮物や、焼き野菜などを添えてもよい",
+        "amount": "適量"
+      }
+    ],
+    "steps": [
+      "1. ハンバーグを焼きます。",
+      "2. 卵は溶き卵と卵白に分けて、ボウルに割りほぐします。",
+      "3. 卵とチーズを混ぜ合わせます。",
+      "4. 焼き卵をデミグラスハンバーグに盛り付け、お好みで野菜を添えます。"
+    ],
+    "prompt": "A close-up shot of a Devilish creamy egg plant & demi-glace burger gratin. The gratin is topped with a creamy egg yolk and a juicy demi-glace burger. The cheese is melted and bubbly, adding to the vibrant image.",
+    "filename": "recipe_1798890958.jpg",
+    "date": "2027-01-02 11:56:57",
+    "timestamp": 1798890958,
+    "likes": 0,
+    "views": 456
+  },
+  {
     "id": "recipe_1798864291",
     "category": "side",
     "category_ja": "サイド",
