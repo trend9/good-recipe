@@ -1,5 +1,54 @@
 [
   {
+    "id": "recipe_1798864291",
+    "category": "side",
+    "category_ja": "サイド",
+    "title_ja": "悪魔の贅沢！海老×クリーミーアボカドグラタン：とろけるチーズとアボカドの甘酸っぱさ！",
+    "title_en": "Decadent Exotic! Creamy Avocado & Lobster Gratin with Creamy Cheese & Sweetness!",
+    "description_ja": "海藻の香ばしさ、クリーミーなアボカドの甘酸っぱさが、贅沢な味わいに！濃厚なチーズと、アボカドの甘さを引き出す、悪魔的な美味しさ！",
+    "description_en": "A decadent and exotic gratin with the creamy sweetness of avocado and lobster. A cheese-based sauce with a touch of sweetness and a buttery richness that is truly devilishly delicious!",
+    "occasion_ja": "パーティーや特別な日に。",
+    "occasion_en": "Perfect for parties and special occasions!",
+    "ingredients": [
+      {
+        "name": "殻付きの海老",
+        "amount": "2個"
+      },
+      {
+        "name": "クリーミーなアボカド",
+        "amount": "1個"
+      },
+      {
+        "name": "牛乳",
+        "amount": "100ml"
+      },
+      {
+        "name": "チーズ (エッセンシャルチーズ)",
+        "amount": "50g"
+      },
+      {
+        "name": "バター",
+        "amount": "50g"
+      },
+      {
+        "name": "小麦粉",
+        "amount": "5g"
+      }
+    ],
+    "steps": [
+      "1. 殻付きの海老を10分ほど水に浸し、塩と胡椒で味を調える。",
+      "2. アボカドは皮を取り、なめらかになるまで潰す。",
+      "3. 軽く混ぜ合わせたチーズとバターをアボカドに加え、混ぜる。",
+      "4.  エビとアボカドのクリーミーなソースをグラタン皿に盛り、小麦粉でコーティングして、焼き上げる。"
+    ],
+    "prompt": "Close-up photo of the lobster, avocado, and cheese gratin, with a creamy and golden cheese sauce, served in a black ceramic dish. ",
+    "filename": "recipe_1798864291.jpg",
+    "date": "2027-01-02 04:32:53",
+    "timestamp": 1798864291,
+    "likes": 0,
+    "views": 206
+  },
+  {
     "id": "recipe_1798844969",
     "category": "side",
     "category_ja": "サイドディッシュ",
